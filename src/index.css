@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+@theme {
+  /* Warm Editorial palette — Chinese Daily */
+  --color-canvas: #faf7f2;
+  --color-surface: #ffffff;
+  --color-subtle: #f3ece2;
+  --color-line: #e8dfd3;
+  --color-line-strong: #d4c5b3;
+  --color-ink: #2b211b;
+  --color-umber: #6b5b50;
+  --color-muted: #9a897d;
+  --color-accent: #8b5a3c;
+  --color-accent-hover: #6f452c;
+  --color-accent-soft: #f4eae0;
+  --color-accent-warm: #c49a6c;
+
+  --color-sage: #2f5d40;
+  --color-sage-bg: #edf5f0;
+  --color-sage-border: #b8d4c2;
+  --color-rust: #9b3b2e;
+  --color-rust-bg: #fbf0ee;
+  --color-rust-border: #e3b8b2;
+  --color-ochre: #8c5e1a;
+  --color-ochre-bg: #fbf5e8;
+  --color-ochre-border: #e5ce9e;
+
+  --font-display: "Newsreader", "Lora", "Noto Serif TC", "Songti TC", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", "Inter", "Noto Sans TC", system-ui, sans-serif;
+
+  --shadow-card: 0 1px 3px rgba(43, 33, 27, 0.05);
+  --shadow-lift: 0 6px 24px rgba(43, 33, 27, 0.09);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-canvas text-ink font-sans antialiased;
+  font-size: 15.5px;
+  line-height: 1.65;
+}
+
+::selection {
+  background: var(--color-accent-soft);
+  color: var(--color-ink);
+}
+
+/* Elegant thin scrollbars */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-line-strong) transparent;
+}
+
+/* Chinese reading passages */
+.prose-zh {
+  font-family: var(--font-display);
+  font-size: 1.125rem;
+  line-height: 1.95;
+  letter-spacing: 0.02em;
+  max-width: 38ch;
+}
+
+/* Pinyin glosses — keep tone marks unclipped */
+.pinyin {
+  font-family: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+  font-size: 0.8125em;
+  line-height: 1.5;
+  padding-top: 0.1em;
+}
+
+input,
+textarea,
+button {
+  font-family: inherit;
+}
+
+input:focus-visible,
+textarea:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--color-accent-warm);
+  outline-offset: 1px;
+}
+
+/* Ruby pinyin annotations — hidden until the 拼音 toggle is on */
+ruby.ruby-zh rt.pinyin-rt {
+  display: none;
+}
+body.show-pinyin ruby.ruby-zh {
+  ruby-align: center;
+  line-height: 1.9;
+}
+body.show-pinyin ruby.ruby-zh rt.pinyin-rt {
+  display: ruby-text;
+  font-family: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+  font-size: 0.55em;
+  font-weight: 400;
+  color: var(--color-accent);
+  letter-spacing: 0;
+}

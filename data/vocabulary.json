@@ -1,0 +1,767 @@
+[
+  {
+    "zh": "你好",
+    "pinyin": "nǐhǎo",
+    "ru": "привет",
+    "exampleZh": "你好！我是大衛。",
+    "exampleRu": "Привет! Я Дэвид.",
+    "en": "hello",
+    "exampleEn": "Hello! I'm David."
+  },
+  {
+    "zh": "您好",
+    "pinyin": "nínhǎo",
+    "ru": "здравствуйте (вежливо)",
+    "exampleZh": "老師，您好！",
+    "exampleRu": "Здравствуйте, учитель!",
+    "en": "hello (polite)",
+    "exampleEn": "Hello, teacher!"
+  },
+  {
+    "zh": "老師",
+    "pinyin": "lǎoshī",
+    "ru": "учитель",
+    "exampleZh": "她是老師。",
+    "exampleRu": "Она учительница.",
+    "en": "teacher",
+    "exampleEn": "She is a teacher."
+  },
+  {
+    "zh": "再見",
+    "pinyin": "zàijiàn",
+    "ru": "до свидания",
+    "exampleZh": "再見！明天見！",
+    "exampleRu": "Пока! До завтра!",
+    "en": "goodbye",
+    "exampleEn": "Bye! See you tomorrow!"
+  },
+  {
+    "zh": "我",
+    "pinyin": "wǒ",
+    "ru": "я",
+    "exampleZh": "我是學生。",
+    "exampleRu": "Я студент.",
+    "en": "I, me",
+    "exampleEn": "I am a student."
+  },
+  {
+    "zh": "你",
+    "pinyin": "nǐ",
+    "ru": "ты",
+    "exampleZh": "你叫什麼名字？",
+    "exampleRu": "Как тебя зовут?",
+    "en": "you",
+    "exampleEn": "What's your name?"
+  },
+  {
+    "zh": "是",
+    "pinyin": "shì",
+    "ru": "быть, являться",
+    "exampleZh": "我是俄羅斯人。",
+    "exampleRu": "Я русский.",
+    "en": "to be",
+    "exampleEn": "I am Russian."
+  },
+  {
+    "zh": "我們",
+    "pinyin": "wǒmen",
+    "ru": "мы",
+    "exampleZh": "我們一起吃飯吧！",
+    "exampleRu": "Давай поедим вместе!",
+    "en": "we",
+    "exampleEn": "Let's eat together!"
+  },
+  {
+    "zh": "很",
+    "pinyin": "hěn",
+    "ru": "очень",
+    "exampleZh": "我很好。",
+    "exampleRu": "У меня всё хорошо.",
+    "en": "very",
+    "exampleEn": "I'm very well."
+  },
+  {
+    "zh": "餓",
+    "pinyin": "è",
+    "ru": "голодный",
+    "exampleZh": "你餓嗎？",
+    "exampleRu": "Ты голоден?",
+    "en": "hungry",
+    "exampleEn": "Are you hungry?"
+  },
+  {
+    "zh": "嗎",
+    "pinyin": "ma",
+    "ru": "частица вопроса «да/нет»",
+    "exampleZh": "你忙嗎？",
+    "exampleRu": "Ты занят?",
+    "en": "yes/no question particle",
+    "exampleEn": "Are you busy?"
+  },
+  {
+    "zh": "也",
+    "pinyin": "yě",
+    "ru": "тоже",
+    "exampleZh": "我也很餓。",
+    "exampleRu": "Я тоже голоден.",
+    "en": "also, too",
+    "exampleEn": "I'm also very hungry."
+  },
+  {
+    "zh": "這個",
+    "pinyin": "zhège",
+    "ru": "этот",
+    "exampleZh": "這個多少錢？",
+    "exampleRu": "Сколько это стоит?",
+    "en": "this",
+    "exampleEn": "How much is this?"
+  },
+  {
+    "zh": "好看",
+    "pinyin": "hǎokàn",
+    "ru": "красивый",
+    "exampleZh": "這個很好看。",
+    "exampleRu": "Это очень красиво.",
+    "en": "good-looking",
+    "exampleEn": "This is very pretty."
+  },
+  {
+    "zh": "不",
+    "pinyin": "bù",
+    "ru": "не",
+    "exampleZh": "這個不好看。",
+    "exampleRu": "Это некрасиво.",
+    "en": "not",
+    "exampleEn": "This is not pretty."
+  },
+  {
+    "zh": "謝謝",
+    "pinyin": "xièxie",
+    "ru": "спасибо",
+    "exampleZh": "謝謝！——不客氣！",
+    "exampleRu": "Спасибо! — Пожалуйста!",
+    "en": "thanks",
+    "exampleEn": "Thanks! — You're welcome!"
+  },
+  {
+    "zh": "對不起",
+    "pinyin": "duìbuqǐ",
+    "ru": "извините",
+    "exampleZh": "對不起！——沒關係！",
+    "exampleRu": "Извините! — Ничего страшного!",
+    "en": "sorry",
+    "exampleEn": "Sorry! — No problem!"
+  },
+  {
+    "zh": "沒關係",
+    "pinyin": "méiguānxi",
+    "ru": "ничего страшного",
+    "exampleZh": "對不起！——沒關係！",
+    "exampleRu": "Извините! — Ничего страшного!",
+    "en": "no problem",
+    "exampleEn": "Sorry! — No problem!"
+  },
+  {
+    "zh": "渴",
+    "pinyin": "kě",
+    "ru": "хотеть пить",
+    "exampleZh": "我很渴。",
+    "exampleRu": "Я очень хочу пить.",
+    "en": "thirsty",
+    "exampleEn": "I'm very thirsty."
+  },
+  {
+    "zh": "忙",
+    "pinyin": "máng",
+    "ru": "занятой",
+    "exampleZh": "他很忙。",
+    "exampleRu": "Он очень занят.",
+    "en": "busy",
+    "exampleEn": "He is very busy."
+  },
+  {
+    "zh": "累",
+    "pinyin": "lèi",
+    "ru": "уставший",
+    "exampleZh": "我很累。",
+    "exampleRu": "Я очень устал.",
+    "en": "tired",
+    "exampleEn": "I'm very tired."
+  },
+  {
+    "zh": "好吃",
+    "pinyin": "hǎochī",
+    "ru": "вкусный",
+    "exampleZh": "麵包很好吃。",
+    "exampleRu": "Хлеб очень вкусный.",
+    "en": "tasty",
+    "exampleEn": "The bread is very tasty."
+  },
+  {
+    "zh": "叫",
+    "pinyin": "jiào",
+    "ru": "звать",
+    "exampleZh": "我叫大衛。",
+    "exampleRu": "Меня зовут Дэвид.",
+    "en": "to be called",
+    "exampleEn": "My name is David."
+  },
+  {
+    "zh": "什麼",
+    "pinyin": "shénme",
+    "ru": "что",
+    "exampleZh": "這是什麼？",
+    "exampleRu": "Что это?",
+    "en": "what",
+    "exampleEn": "What is this?"
+  },
+  {
+    "zh": "名字",
+    "pinyin": "míngzi",
+    "ru": "имя",
+    "exampleZh": "你的名字是什麼？",
+    "exampleRu": "Как твоё имя?",
+    "en": "name",
+    "exampleEn": "What is your name?"
+  },
+  {
+    "zh": "哪",
+    "pinyin": "nǎ",
+    "ru": "который, какой",
+    "exampleZh": "你是哪國人？",
+    "exampleRu": "Какой ты национальности?",
+    "en": "which",
+    "exampleEn": "What nationality are you?"
+  },
+  {
+    "zh": "國",
+    "pinyin": "guó",
+    "ru": "страна",
+    "exampleZh": "你是哪國人？",
+    "exampleRu": "Какой ты национальности?",
+    "en": "country",
+    "exampleEn": "What nationality are you?"
+  },
+  {
+    "zh": "人",
+    "pinyin": "rén",
+    "ru": "человек",
+    "exampleZh": "我是俄羅斯人。",
+    "exampleRu": "Я русский.",
+    "en": "person",
+    "exampleEn": "I am Russian."
+  },
+  {
+    "zh": "呢",
+    "pinyin": "ne",
+    "ru": "а ты? (возврат вопроса)",
+    "exampleZh": "我是日本人。你呢？",
+    "exampleRu": "Я японец. А ты?",
+    "en": "and you?",
+    "exampleEn": "I'm Japanese. And you?"
+  },
+  {
+    "zh": "的",
+    "pinyin": "de",
+    "ru": "притяжательная частица",
+    "exampleZh": "這是我的電話。",
+    "exampleRu": "Это мой телефон.",
+    "en": "possessive particle",
+    "exampleEn": "This is my phone."
+  },
+  {
+    "zh": "電話",
+    "pinyin": "diànhuà",
+    "ru": "телефон",
+    "exampleZh": "你的電話是多少？",
+    "exampleRu": "Какой у тебя телефон?",
+    "en": "telephone",
+    "exampleEn": "What is your phone number?"
+  },
+  {
+    "zh": "號碼",
+    "pinyin": "hàomǎ",
+    "ru": "номер",
+    "exampleZh": "你的電話號碼是多少？",
+    "exampleRu": "Какой твой номер телефона?",
+    "en": "number",
+    "exampleEn": "What is your phone number?"
+  },
+  {
+    "zh": "多少",
+    "pinyin": "duōshao",
+    "ru": "сколько",
+    "exampleZh": "西瓜多少錢？",
+    "exampleRu": "Сколько стоит арбуз?",
+    "en": "how many, how much",
+    "exampleEn": "How much is the watermelon?"
+  },
+  {
+    "zh": "中國",
+    "pinyin": "Zhōngguó",
+    "ru": "Китай",
+    "exampleZh": "他是中國人。",
+    "exampleRu": "Он китаец.",
+    "en": "China",
+    "exampleEn": "He is Chinese."
+  },
+  {
+    "zh": "俄羅斯",
+    "pinyin": "Éluósī",
+    "ru": "Россия",
+    "exampleZh": "我是俄羅斯人。",
+    "exampleRu": "Я русский.",
+    "en": "Russia",
+    "exampleEn": "I am Russian."
+  },
+  {
+    "zh": "日本",
+    "pinyin": "Rìběn",
+    "ru": "Япония",
+    "exampleZh": "我是日本人。",
+    "exampleRu": "Я японец.",
+    "en": "Japan",
+    "exampleEn": "I am Japanese."
+  },
+  {
+    "zh": "今天",
+    "pinyin": "jīntiān",
+    "ru": "сегодня",
+    "exampleZh": "今天星期六。",
+    "exampleRu": "Сегодня суббота.",
+    "en": "today",
+    "exampleEn": "Today is Saturday."
+  },
+  {
+    "zh": "昨天",
+    "pinyin": "zuótiān",
+    "ru": "вчера",
+    "exampleZh": "昨天是星期五。",
+    "exampleRu": "Вчера была пятница.",
+    "en": "yesterday",
+    "exampleEn": "Yesterday was Friday."
+  },
+  {
+    "zh": "明天",
+    "pinyin": "míngtiān",
+    "ru": "завтра",
+    "exampleZh": "明天見！",
+    "exampleRu": "До завтра!",
+    "en": "tomorrow",
+    "exampleEn": "See you tomorrow!"
+  },
+  {
+    "zh": "現在",
+    "pinyin": "xiànzài",
+    "ru": "сейчас",
+    "exampleZh": "現在幾點？",
+    "exampleRu": "Который час?",
+    "en": "now",
+    "exampleEn": "What time is it now?"
+  },
+  {
+    "zh": "星期",
+    "pinyin": "xīngqī",
+    "ru": "неделя; день недели",
+    "exampleZh": "今天星期幾？",
+    "exampleRu": "Какой сегодня день недели?",
+    "en": "week; day of week",
+    "exampleEn": "What day is it today?"
+  },
+  {
+    "zh": "週末",
+    "pinyin": "zhōumò",
+    "ru": "выходные",
+    "exampleZh": "週末我很忙。",
+    "exampleRu": "В выходные я занят.",
+    "en": "weekend",
+    "exampleEn": "I'm busy on weekends."
+  },
+  {
+    "zh": "月",
+    "pinyin": "yuè",
+    "ru": "месяц",
+    "exampleZh": "這個月是九月。",
+    "exampleRu": "Этот месяц — сентябрь.",
+    "en": "month",
+    "exampleEn": "This month is September."
+  },
+  {
+    "zh": "號",
+    "pinyin": "hào",
+    "ru": "число (дата)",
+    "exampleZh": "今天是幾月幾號？",
+    "exampleRu": "Какое сегодня число?",
+    "en": "date (day of month)",
+    "exampleEn": "What is today's date?"
+  },
+  {
+    "zh": "幾",
+    "pinyin": "jǐ",
+    "ru": "сколько (до 10)",
+    "exampleZh": "你幾點上班？",
+    "exampleRu": "Во сколько ты на работу?",
+    "en": "how many (up to 10)",
+    "exampleEn": "What time do you start work?"
+  },
+  {
+    "zh": "生日",
+    "pinyin": "shēngrì",
+    "ru": "день рождения",
+    "exampleZh": "我的生日是九月六號。",
+    "exampleRu": "Мой день рождения — 6 сентября.",
+    "en": "birthday",
+    "exampleEn": "My birthday is September 6th."
+  },
+  {
+    "zh": "早上",
+    "pinyin": "zǎoshang",
+    "ru": "утро",
+    "exampleZh": "我早上九點起床。",
+    "exampleRu": "Я встаю в девять утра.",
+    "en": "morning",
+    "exampleEn": "I get up at nine in the morning."
+  },
+  {
+    "zh": "上午",
+    "pinyin": "shàngwǔ",
+    "ru": "до полудня",
+    "exampleZh": "上午我看書。",
+    "exampleRu": "Утром я читаю.",
+    "en": "before noon",
+    "exampleEn": "I read in the morning."
+  },
+  {
+    "zh": "中午",
+    "pinyin": "zhōngwǔ",
+    "ru": "полдень",
+    "exampleZh": "中午我吃飯。",
+    "exampleRu": "В полдень я обедаю.",
+    "en": "noon",
+    "exampleEn": "I have lunch at noon."
+  },
+  {
+    "zh": "下午",
+    "pinyin": "xiàwǔ",
+    "ru": "после полудня",
+    "exampleZh": "下午三點。",
+    "exampleRu": "Три часа дня.",
+    "en": "afternoon",
+    "exampleEn": "Three in the afternoon."
+  },
+  {
+    "zh": "晚上",
+    "pinyin": "wǎnshang",
+    "ru": "вечер",
+    "exampleZh": "晚上我們一起吃飯吧。",
+    "exampleRu": "Вечером давай поедим вместе.",
+    "en": "evening",
+    "exampleEn": "Let's have dinner together in the evening."
+  },
+  {
+    "zh": "起床",
+    "pinyin": "qǐchuáng",
+    "ru": "вставать",
+    "exampleZh": "我九點起床。",
+    "exampleRu": "Я встаю в девять.",
+    "en": "get up",
+    "exampleEn": "I get up at nine."
+  },
+  {
+    "zh": "睡覺",
+    "pinyin": "shuìjiào",
+    "ru": "ложиться спать",
+    "exampleZh": "我晚上十一點睡覺。",
+    "exampleRu": "Я ложусь спать в 11 вечера.",
+    "en": "sleep",
+    "exampleEn": "I go to bed at 11 pm."
+  },
+  {
+    "zh": "吃飯",
+    "pinyin": "chīfàn",
+    "ru": "есть, приём пищи",
+    "exampleZh": "我們一起吃飯吧。",
+    "exampleRu": "Давай поедим вместе.",
+    "en": "eat, have a meal",
+    "exampleEn": "Let's eat together."
+  },
+  {
+    "zh": "吃早飯",
+    "pinyin": "chīzǎofàn",
+    "ru": "завтракать",
+    "exampleZh": "我七點吃早飯。",
+    "exampleRu": "Я завтракаю в семь.",
+    "en": "have breakfast",
+    "exampleEn": "I have breakfast at seven."
+  },
+  {
+    "zh": "上班",
+    "pinyin": "shàngbān",
+    "ru": "идти на работу",
+    "exampleZh": "我九點上班。",
+    "exampleRu": "Я начинаю работу в девять.",
+    "en": "go to work",
+    "exampleEn": "I start work at nine."
+  },
+  {
+    "zh": "下班",
+    "pinyin": "xiàbān",
+    "ru": "заканчивать работу",
+    "exampleZh": "你幾點下班？",
+    "exampleRu": "Во сколько ты заканчиваешь?",
+    "en": "finish work",
+    "exampleEn": "What time do you finish work?"
+  },
+  {
+    "zh": "看書",
+    "pinyin": "kànshū",
+    "ru": "читать книгу",
+    "exampleZh": "我下午看書。",
+    "exampleRu": "Днём я читаю.",
+    "en": "read a book",
+    "exampleEn": "I read in the afternoon."
+  },
+  {
+    "zh": "點",
+    "pinyin": "diǎn",
+    "ru": "час (времени)",
+    "exampleZh": "現在八點。",
+    "exampleRu": "Сейчас восемь часов.",
+    "en": "o'clock",
+    "exampleEn": "It's eight o'clock now."
+  },
+  {
+    "zh": "分",
+    "pinyin": "fēn",
+    "ru": "минута",
+    "exampleZh": "八點十分。",
+    "exampleRu": "Десять минут девятого.",
+    "en": "minute",
+    "exampleEn": "Ten past eight."
+  },
+  {
+    "zh": "半",
+    "pinyin": "bàn",
+    "ru": "половина",
+    "exampleZh": "我五點半下課。",
+    "exampleRu": "Занятия кончаются в полшестого.",
+    "en": "half",
+    "exampleEn": "My classes end at half past five."
+  },
+  {
+    "zh": "什麼時候",
+    "pinyin": "shénme shíhou",
+    "ru": "когда",
+    "exampleZh": "你什麼時候下課？",
+    "exampleRu": "Когда у тебя заканчиваются занятия?",
+    "en": "when",
+    "exampleEn": "When do your classes end?"
+  },
+  {
+    "zh": "吧",
+    "pinyin": "ba",
+    "ru": "частица предложения/приглашения",
+    "exampleZh": "我們一起吃飯吧。",
+    "exampleRu": "Давай поедим вместе.",
+    "en": "suggestion particle",
+    "exampleEn": "Let's eat together."
+  },
+  {
+    "zh": "請問",
+    "pinyin": "qǐngwèn",
+    "ru": "скажите, пожалуйста",
+    "exampleZh": "請問，現在幾點？",
+    "exampleRu": "Скажите, который час?",
+    "en": "excuse me, may I ask",
+    "exampleEn": "Excuse me, what time is it?"
+  },
+  {
+    "zh": "西瓜",
+    "pinyin": "xīguā",
+    "ru": "арбуз",
+    "exampleZh": "西瓜多少錢一斤？",
+    "exampleRu": "Сколько стоит арбуз за цзинь?",
+    "en": "watermelon",
+    "exampleEn": "How much is the watermelon per jin?"
+  },
+  {
+    "zh": "錢",
+    "pinyin": "qián",
+    "ru": "деньги",
+    "exampleZh": "這個多少錢？",
+    "exampleRu": "Сколько это стоит?",
+    "en": "money",
+    "exampleEn": "How much is this?"
+  },
+  {
+    "zh": "斤",
+    "pinyin": "jīn",
+    "ru": "цзинь (мера веса, 500 г)",
+    "exampleZh": "我要三斤。",
+    "exampleRu": "Дайте три цзиня.",
+    "en": "jin (500 g)",
+    "exampleEn": "I want three jin."
+  },
+  {
+    "zh": "塊",
+    "pinyin": "kuài",
+    "ru": "юань (разговорное)",
+    "exampleZh": "兩塊五。",
+    "exampleRu": "Два с половиной юаня.",
+    "en": "yuan (colloquial)",
+    "exampleEn": "Two and a half yuan."
+  },
+  {
+    "zh": "要",
+    "pinyin": "yào",
+    "ru": "хотеть, брать",
+    "exampleZh": "我要這個。",
+    "exampleRu": "Я возьму вот этот.",
+    "en": "want, take",
+    "exampleEn": "I'll take this one."
+  },
+  {
+    "zh": "蘋果",
+    "pinyin": "píngguǒ",
+    "ru": "яблоко",
+    "exampleZh": "蘋果十塊錢三斤。",
+    "exampleRu": "Яблоки — 10 юаней за три цзиня.",
+    "en": "apple",
+    "exampleEn": "Apples are 10 yuan for three jin."
+  },
+  {
+    "zh": "怎麼",
+    "pinyin": "zěnme",
+    "ru": "как",
+    "exampleZh": "蘋果怎麼賣？",
+    "exampleRu": "По чём яблоки?",
+    "en": "how",
+    "exampleEn": "How are the apples sold?"
+  },
+  {
+    "zh": "賣",
+    "pinyin": "mài",
+    "ru": "продавать",
+    "exampleZh": "你賣什麼？",
+    "exampleRu": "Что вы продаёте?",
+    "en": "sell",
+    "exampleEn": "What do you sell?"
+  },
+  {
+    "zh": "一共",
+    "pinyin": "yígòng",
+    "ru": "всего, итого",
+    "exampleZh": "一共多少錢？",
+    "exampleRu": "Сколько всего?",
+    "en": "in total",
+    "exampleEn": "How much in total?"
+  },
+  {
+    "zh": "買",
+    "pinyin": "mǎi",
+    "ru": "покупать",
+    "exampleZh": "我去買東西。",
+    "exampleRu": "Я иду за покупками.",
+    "en": "buy",
+    "exampleEn": "I'm going shopping."
+  },
+  {
+    "zh": "買東西",
+    "pinyin": "mǎi dōngxi",
+    "ru": "покупать вещи; идти за покупками",
+    "exampleZh": "我和朋友去買東西。",
+    "exampleRu": "Мы с другом идём за покупками.",
+    "en": "go shopping",
+    "exampleEn": "A friend and I are going shopping."
+  },
+  {
+    "zh": "瓶",
+    "pinyin": "píng",
+    "ru": "бутылка (счётное слово)",
+    "exampleZh": "兩瓶礦泉水。",
+    "exampleRu": "Две бутылки минералки.",
+    "en": "bottle (measure word)",
+    "exampleEn": "Two bottles of mineral water."
+  },
+  {
+    "zh": "礦泉水",
+    "pinyin": "kuàngquánshuǐ",
+    "ru": "минеральная вода",
+    "exampleZh": "我要兩瓶礦泉水。",
+    "exampleRu": "Мне две бутылки минералки.",
+    "en": "mineral water",
+    "exampleEn": "I want two bottles of mineral water."
+  },
+  {
+    "zh": "給",
+    "pinyin": "gěi",
+    "ru": "дать; вот, держите",
+    "exampleZh": "給你。",
+    "exampleRu": "Вот, держите.",
+    "en": "give; here you are",
+    "exampleEn": "Here you are."
+  },
+  {
+    "zh": "還",
+    "pinyin": "hái",
+    "ru": "ещё",
+    "exampleZh": "還要別的嗎？",
+    "exampleRu": "Что-нибудь ещё?",
+    "en": "also, still",
+    "exampleEn": "Anything else?"
+  },
+  {
+    "zh": "別的",
+    "pinyin": "biéde",
+    "ru": "другой; что-нибудь ещё",
+    "exampleZh": "你還要別的嗎？",
+    "exampleRu": "Хотите ещё что-нибудь?",
+    "en": "other; anything else",
+    "exampleEn": "Would you like anything else?"
+  },
+  {
+    "zh": "麵包",
+    "pinyin": "miànbāo",
+    "ru": "хлеб, булка",
+    "exampleZh": "一個麵包多少錢？",
+    "exampleRu": "Сколько стоит один хлеб?",
+    "en": "bread, bun",
+    "exampleEn": "How much is one bread roll?"
+  },
+  {
+    "zh": "個",
+    "pinyin": "ge",
+    "ru": "универсальное счётное слово",
+    "exampleZh": "一個西瓜。",
+    "exampleRu": "Один арбуз.",
+    "en": "universal measure word",
+    "exampleEn": "One watermelon."
+  },
+  {
+    "zh": "香蕉",
+    "pinyin": "xiāngjiāo",
+    "ru": "банан",
+    "exampleZh": "香蕉怎麼賣？",
+    "exampleRu": "По чём бананы?",
+    "en": "banana",
+    "exampleEn": "How are the bananas sold?"
+  },
+  {
+    "zh": "牛奶",
+    "pinyin": "niúnǎi",
+    "ru": "молоко",
+    "exampleZh": "我要一杯牛奶。",
+    "exampleRu": "Мне стакан молока.",
+    "en": "milk",
+    "exampleEn": "I want a glass of milk."
+  },
+  {
+    "zh": "咖啡",
+    "pinyin": "kāfēi",
+    "ru": "кофе",
+    "exampleZh": "我想喝咖啡。",
+    "exampleRu": "Я хочу кофе.",
+    "en": "coffee",
+    "exampleEn": "I want to drink coffee."
+  }
+]

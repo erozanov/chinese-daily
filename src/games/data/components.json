@@ -1,0 +1,1225 @@
+{
+  "characters": [
+    {
+      "char": "媽",
+      "pinyin": "mā",
+      "ru": "мама",
+      "parts": [
+        "女",
+        "馬"
+      ],
+      "partMeaningsRu": [
+        "женщина",
+        "лошадь (звук «ма»)"
+      ],
+      "storyRu": "Женщина, которая зовётся «ма» — мама.",
+      "en": "mom",
+      "partMeaningsEn": [
+        "woman",
+        "horse (sound 'ma')"
+      ],
+      "storyEn": "A woman called 'ma' — mom."
+    },
+    {
+      "char": "好",
+      "pinyin": "hǎo",
+      "ru": "хороший",
+      "parts": [
+        "女",
+        "子"
+      ],
+      "partMeaningsRu": [
+        "женщина",
+        "ребёнок"
+      ],
+      "storyRu": "Женщина с ребёнком — это хорошо.",
+      "en": "good",
+      "partMeaningsEn": [
+        "woman",
+        "child"
+      ],
+      "storyEn": "A woman with a child — that's good."
+    },
+    {
+      "char": "她",
+      "pinyin": "tā",
+      "ru": "она",
+      "parts": [
+        "女",
+        "也"
+      ],
+      "partMeaningsRu": [
+        "женщина",
+        "тоже (звук «е»)"
+      ],
+      "storyRu": "«Женщина-е» — она.",
+      "en": "she",
+      "partMeaningsEn": [
+        "woman",
+        "also (sound 'e')"
+      ],
+      "storyEn": "'Woman-e' — she."
+    },
+    {
+      "char": "他",
+      "pinyin": "tā",
+      "ru": "он",
+      "parts": [
+        "亻",
+        "也"
+      ],
+      "partMeaningsRu": [
+        "человек",
+        "тоже (звук «е»)"
+      ],
+      "storyRu": "«Человек-е» — он.",
+      "en": "he",
+      "partMeaningsEn": [
+        "person",
+        "also (sound 'e')"
+      ],
+      "storyEn": "'Person-e' — he."
+    },
+    {
+      "char": "明",
+      "pinyin": "míng",
+      "ru": "светлый",
+      "parts": [
+        "日",
+        "月"
+      ],
+      "partMeaningsRu": [
+        "солнце",
+        "луна"
+      ],
+      "storyRu": "Солнце и луна вместе — светло.",
+      "en": "bright",
+      "partMeaningsEn": [
+        "sun",
+        "moon"
+      ],
+      "storyEn": "Sun and moon together — bright."
+    },
+    {
+      "char": "早",
+      "pinyin": "zǎo",
+      "ru": "рано, утро",
+      "parts": [
+        "日",
+        "十"
+      ],
+      "partMeaningsRu": [
+        "солнце",
+        "десять"
+      ],
+      "storyRu": "Солнце уже поднялось на десять — утро.",
+      "en": "early, morning",
+      "partMeaningsEn": [
+        "sun",
+        "ten"
+      ],
+      "storyEn": "The sun is already up at ten — morning."
+    },
+    {
+      "char": "是",
+      "pinyin": "shì",
+      "ru": "быть",
+      "parts": [
+        "日",
+        "正"
+      ],
+      "partMeaningsRu": [
+        "солнце",
+        "правильно"
+      ],
+      "storyRu": "«Правильное солнце» — так и есть, быть.",
+      "en": "be",
+      "partMeaningsEn": [
+        "sun",
+        "correct"
+      ],
+      "storyEn": "'Proper sun' — it is so, to be."
+    },
+    {
+      "char": "吃",
+      "pinyin": "chī",
+      "ru": "есть",
+      "parts": [
+        "口",
+        "乞"
+      ],
+      "partMeaningsRu": [
+        "рот",
+        "просить (звук «ци»)"
+      ],
+      "storyRu": "Рот просит — едим.",
+      "en": "eat",
+      "partMeaningsEn": [
+        "mouth",
+        "beg (sound 'qi')"
+      ],
+      "storyEn": "The mouth begs — we eat."
+    },
+    {
+      "char": "喝",
+      "pinyin": "hē",
+      "ru": "пить",
+      "parts": [
+        "口",
+        "曷"
+      ],
+      "partMeaningsRu": [
+        "рот",
+        "(звук «хэ»)"
+      ],
+      "storyRu": "Рот + звук «хэ» — пьём.",
+      "en": "drink",
+      "partMeaningsEn": [
+        "mouth",
+        "(sound 'he')"
+      ],
+      "storyEn": "Mouth + sound 'he' — we drink."
+    },
+    {
+      "char": "渴",
+      "pinyin": "kě",
+      "ru": "хотеть пить",
+      "parts": [
+        "氵",
+        "曷"
+      ],
+      "partMeaningsRu": [
+        "вода",
+        "(звук «кэ»)"
+      ],
+      "storyRu": "Воды хочется — жажда.",
+      "en": "thirsty",
+      "partMeaningsEn": [
+        "water",
+        "(sound 'ke')"
+      ],
+      "storyEn": "Wanting water — thirst."
+    },
+    {
+      "char": "嗎",
+      "pinyin": "ma",
+      "ru": "частица вопроса",
+      "parts": [
+        "口",
+        "馬"
+      ],
+      "partMeaningsRu": [
+        "рот",
+        "лошадь (звук «ма»)"
+      ],
+      "storyRu": "Рот спрашивает «ма?» — вопрос.",
+      "en": "question particle",
+      "partMeaningsEn": [
+        "mouth",
+        "horse (sound 'ma')"
+      ],
+      "storyEn": "The mouth asks 'ma?' — a question."
+    },
+    {
+      "char": "和",
+      "pinyin": "hé",
+      "ru": "и, с",
+      "parts": [
+        "禾",
+        "口"
+      ],
+      "partMeaningsRu": [
+        "злак",
+        "рот"
+      ],
+      "storyRu": "Злак и рот в согласии — «и, вместе».",
+      "en": "and, with",
+      "partMeaningsEn": [
+        "grain",
+        "mouth"
+      ],
+      "storyEn": "Grain and mouth in harmony — 'and, together'."
+    },
+    {
+      "char": "語",
+      "pinyin": "yǔ",
+      "ru": "язык",
+      "parts": [
+        "言",
+        "吾"
+      ],
+      "partMeaningsRu": [
+        "речь",
+        "я (звук «у»)"
+      ],
+      "storyRu": "Речь + «я» — язык.",
+      "en": "language",
+      "partMeaningsEn": [
+        "speech",
+        "I (sound 'wu')"
+      ],
+      "storyEn": "Speech + 'I' — language."
+    },
+    {
+      "char": "話",
+      "pinyin": "huà",
+      "ru": "разговор, речь",
+      "parts": [
+        "言",
+        "舌"
+      ],
+      "partMeaningsRu": [
+        "речь",
+        "язык (орган)"
+      ],
+      "storyRu": "Речь через язык — разговор.",
+      "en": "speech, talk",
+      "partMeaningsEn": [
+        "speech",
+        "tongue"
+      ],
+      "storyEn": "Speech through the tongue — talk."
+    },
+    {
+      "char": "說",
+      "pinyin": "shuō",
+      "ru": "говорить",
+      "parts": [
+        "言",
+        "兌"
+      ],
+      "partMeaningsRu": [
+        "речь",
+        "(звук «шо»)"
+      ],
+      "storyRu": "Речь + «шо» — говорить.",
+      "en": "speak",
+      "partMeaningsEn": [
+        "speech",
+        "(sound 'shuo')"
+      ],
+      "storyEn": "Speech + 'shuo' — to speak."
+    },
+    {
+      "char": "請",
+      "pinyin": "qǐng",
+      "ru": "просить",
+      "parts": [
+        "言",
+        "青"
+      ],
+      "partMeaningsRu": [
+        "речь",
+        "зелёный (звук «цин»)"
+      ],
+      "storyRu": "Речь + «цин» — прошу.",
+      "en": "ask, invite",
+      "partMeaningsEn": [
+        "speech",
+        "green (sound 'qing')"
+      ],
+      "storyEn": "Speech + 'qing' — please."
+    },
+    {
+      "char": "謝",
+      "pinyin": "xiè",
+      "ru": "благодарить",
+      "parts": [
+        "言",
+        "射"
+      ],
+      "partMeaningsRu": [
+        "речь",
+        "стрелять (звук «ше»)"
+      ],
+      "storyRu": "Речь + «ше» — спасибо.",
+      "en": "thank",
+      "partMeaningsEn": [
+        "speech",
+        "shoot (sound 'she')"
+      ],
+      "storyEn": "Speech + 'she' — thanks."
+    },
+    {
+      "char": "飯",
+      "pinyin": "fàn",
+      "ru": "еда",
+      "parts": [
+        "食",
+        "反"
+      ],
+      "partMeaningsRu": [
+        "еда",
+        "(звук «фань»)"
+      ],
+      "storyRu": "Еда + «фань» — приём пищи.",
+      "en": "food",
+      "partMeaningsEn": [
+        "food",
+        "(sound 'fan')"
+      ],
+      "storyEn": "Food + 'fan' — a meal."
+    },
+    {
+      "char": "餓",
+      "pinyin": "è",
+      "ru": "голодный",
+      "parts": [
+        "食",
+        "我"
+      ],
+      "partMeaningsRu": [
+        "еда",
+        "я"
+      ],
+      "storyRu": "«Мне еды!» — голоден.",
+      "en": "hungry",
+      "partMeaningsEn": [
+        "food",
+        "I"
+      ],
+      "storyEn": "'I [need] food!' — hungry."
+    },
+    {
+      "char": "買",
+      "pinyin": "mǎi",
+      "ru": "покупать",
+      "parts": [
+        "罒",
+        "貝"
+      ],
+      "partMeaningsRu": [
+        "сеть",
+        "раковина-деньги"
+      ],
+      "storyRu": "Берём деньги сетью — покупаем.",
+      "en": "buy",
+      "partMeaningsEn": [
+        "net",
+        "shell-money"
+      ],
+      "storyEn": "Scooping up money with a net — buying."
+    },
+    {
+      "char": "賣",
+      "pinyin": "mài",
+      "ru": "продавать",
+      "parts": [
+        "士",
+        "買"
+      ],
+      "partMeaningsRu": [
+        "учёный",
+        "покупать"
+      ],
+      "storyRu": "Учёный «покупает» наоборот — продаёт.",
+      "en": "sell",
+      "partMeaningsEn": [
+        "scholar",
+        "buy"
+      ],
+      "storyEn": "A scholar 'buys' in reverse — sells."
+    },
+    {
+      "char": "錢",
+      "pinyin": "qián",
+      "ru": "деньги",
+      "parts": [
+        "金",
+        "戔"
+      ],
+      "partMeaningsRu": [
+        "металл",
+        "(звук «цзянь»)"
+      ],
+      "storyRu": "Металл + «цзянь» — деньги.",
+      "en": "money",
+      "partMeaningsEn": [
+        "metal",
+        "(sound 'jian')"
+      ],
+      "storyEn": "Metal + 'jian' — money."
+    },
+    {
+      "char": "給",
+      "pinyin": "gěi",
+      "ru": "дать",
+      "parts": [
+        "糸",
+        "合"
+      ],
+      "partMeaningsRu": [
+        "шёлк",
+        "вместе (звук «гэ»)"
+      ],
+      "storyRu": "Шёлк вместе — подарок, дать.",
+      "en": "give",
+      "partMeaningsEn": [
+        "silk",
+        "together (sound 'ge')"
+      ],
+      "storyEn": "Silk together — a gift, to give."
+    },
+    {
+      "char": "們",
+      "pinyin": "men",
+      "ru": "мн. число",
+      "parts": [
+        "亻",
+        "門"
+      ],
+      "partMeaningsRu": [
+        "человек",
+        "ворота (звук «мэнь»)"
+      ],
+      "storyRu": "Люди у ворот — множественное число.",
+      "en": "plural suffix",
+      "partMeaningsEn": [
+        "person",
+        "gate (sound 'men')"
+      ],
+      "storyEn": "People at the gate — plural."
+    },
+    {
+      "char": "個",
+      "pinyin": "ge",
+      "ru": "счётное слово",
+      "parts": [
+        "亻",
+        "固"
+      ],
+      "partMeaningsRu": [
+        "человек",
+        "твёрдый (звук «гу»)"
+      ],
+      "storyRu": "Человек + «гу» — универсальная штука для счёта.",
+      "en": "measure word",
+      "partMeaningsEn": [
+        "person",
+        "solid (sound 'gu')"
+      ],
+      "storyEn": "Person + 'gu' — the universal counting piece."
+    },
+    {
+      "char": "家",
+      "pinyin": "jiā",
+      "ru": "дом",
+      "parts": [
+        "宀",
+        "豕"
+      ],
+      "partMeaningsRu": [
+        "крыша",
+        "свинья"
+      ],
+      "storyRu": "Свинья под крышей — дом (в древнем Китае!).",
+      "en": "home",
+      "partMeaningsEn": [
+        "roof",
+        "pig"
+      ],
+      "storyEn": "A pig under the roof — home (in ancient China!)."
+    },
+    {
+      "char": "安",
+      "pinyin": "ān",
+      "ru": "спокойный",
+      "parts": [
+        "宀",
+        "女"
+      ],
+      "partMeaningsRu": [
+        "крыша",
+        "женщина"
+      ],
+      "storyRu": "Женщина под крышей — спокойствие.",
+      "en": "peace",
+      "partMeaningsEn": [
+        "roof",
+        "woman"
+      ],
+      "storyEn": "A woman under the roof — peace."
+    },
+    {
+      "char": "字",
+      "pinyin": "zì",
+      "ru": "иероглиф",
+      "parts": [
+        "宀",
+        "子"
+      ],
+      "partMeaningsRu": [
+        "крыша",
+        "ребёнок"
+      ],
+      "storyRu": "Ребёнок под крышей учит иероглифы.",
+      "en": "character",
+      "partMeaningsEn": [
+        "roof",
+        "child"
+      ],
+      "storyEn": "A child under the roof learns characters."
+    },
+    {
+      "char": "學",
+      "pinyin": "xué",
+      "ru": "учиться",
+      "parts": [
+        "⺍",
+        "冖",
+        "子"
+      ],
+      "partMeaningsRu": [
+        "руки с палочками",
+        "крыша",
+        "ребёнок"
+      ],
+      "storyRu": "Ребёнок под крышей считает палочками — учится.",
+      "en": "study",
+      "partMeaningsEn": [
+        "hands with sticks",
+        "roof",
+        "child"
+      ],
+      "storyEn": "A child under the roof counts sticks — studying."
+    },
+    {
+      "char": "茶",
+      "pinyin": "chá",
+      "ru": "чай",
+      "parts": [
+        "艹",
+        "人",
+        "木"
+      ],
+      "partMeaningsRu": [
+        "трава",
+        "человек",
+        "дерево"
+      ],
+      "storyRu": "Человек между травой и деревом собирает чай.",
+      "en": "tea",
+      "partMeaningsEn": [
+        "grass",
+        "person",
+        "tree"
+      ],
+      "storyEn": "A person between grass and tree picks tea."
+    },
+    {
+      "char": "菜",
+      "pinyin": "cài",
+      "ru": "овощи, блюдо",
+      "parts": [
+        "艹",
+        "采"
+      ],
+      "partMeaningsRu": [
+        "трава",
+        "собирать"
+      ],
+      "storyRu": "Траву собирают — овощи.",
+      "en": "vegetables, dish",
+      "partMeaningsEn": [
+        "grass",
+        "pick"
+      ],
+      "storyEn": "Grass is picked — vegetables."
+    },
+    {
+      "char": "花",
+      "pinyin": "huā",
+      "ru": "цветок",
+      "parts": [
+        "艹",
+        "化"
+      ],
+      "partMeaningsRu": [
+        "трава",
+        "превращаться (звук «хуа»)"
+      ],
+      "storyRu": "Трава превращается — цветок.",
+      "en": "flower",
+      "partMeaningsEn": [
+        "grass",
+        "transform (sound 'hua')"
+      ],
+      "storyEn": "Grass transforms — a flower."
+    },
+    {
+      "char": "電",
+      "pinyin": "diàn",
+      "ru": "электричество",
+      "parts": [
+        "雨",
+        "电"
+      ],
+      "partMeaningsRu": [
+        "дождь",
+        "молния"
+      ],
+      "storyRu": "Молния в дождевом облаке — электричество.",
+      "en": "electricity",
+      "partMeaningsEn": [
+        "rain",
+        "lightning"
+      ],
+      "storyEn": "Lightning in a rain cloud — electricity."
+    },
+    {
+      "char": "問",
+      "pinyin": "wèn",
+      "ru": "спрашивать",
+      "parts": [
+        "門",
+        "口"
+      ],
+      "partMeaningsRu": [
+        "ворота",
+        "рот"
+      ],
+      "storyRu": "Спросить ртом у ворот — спрашивать.",
+      "en": "ask",
+      "partMeaningsEn": [
+        "gate",
+        "mouth"
+      ],
+      "storyEn": "Ask with the mouth at the gate — to ask."
+    },
+    {
+      "char": "間",
+      "pinyin": "jiān",
+      "ru": "промежуток, комната",
+      "parts": [
+        "門",
+        "日"
+      ],
+      "partMeaningsRu": [
+        "ворота",
+        "солнце"
+      ],
+      "storyRu": "Солнце в воротах — щель, промежуток.",
+      "en": "interval, room",
+      "partMeaningsEn": [
+        "gate",
+        "sun"
+      ],
+      "storyEn": "Sunlight through the gate — a gap, an interval."
+    },
+    {
+      "char": "看",
+      "pinyin": "kàn",
+      "ru": "смотреть",
+      "parts": [
+        "手",
+        "目"
+      ],
+      "partMeaningsRu": [
+        "рука",
+        "глаз"
+      ],
+      "storyRu": "Рука над глазом — смотрим вдаль.",
+      "en": "look",
+      "partMeaningsEn": [
+        "hand",
+        "eye"
+      ],
+      "storyEn": "A hand over the eye — looking into the distance."
+    },
+    {
+      "char": "睡",
+      "pinyin": "shuì",
+      "ru": "спать",
+      "parts": [
+        "目",
+        "垂"
+      ],
+      "partMeaningsRu": [
+        "глаз",
+        "поникать"
+      ],
+      "storyRu": "Глаз поникает — спим.",
+      "en": "sleep",
+      "partMeaningsEn": [
+        "eye",
+        "droop"
+      ],
+      "storyEn": "The eye droops — we sleep."
+    },
+    {
+      "char": "男",
+      "pinyin": "nán",
+      "ru": "мужчина",
+      "parts": [
+        "田",
+        "力"
+      ],
+      "partMeaningsRu": [
+        "поле",
+        "сила"
+      ],
+      "storyRu": "Сила в поле — мужчина.",
+      "en": "man",
+      "partMeaningsEn": [
+        "field",
+        "strength"
+      ],
+      "storyEn": "Strength in the field — a man."
+    },
+    {
+      "char": "忙",
+      "pinyin": "máng",
+      "ru": "занятой",
+      "parts": [
+        "忄",
+        "亡"
+      ],
+      "partMeaningsRu": [
+        "сердце",
+        "потеря"
+      ],
+      "storyRu": "Сердце теряется — занят.",
+      "en": "busy",
+      "partMeaningsEn": [
+        "heart",
+        "lose"
+      ],
+      "storyEn": "The heart is lost — busy."
+    },
+    {
+      "char": "想",
+      "pinyin": "xiǎng",
+      "ru": "думать, хотеть",
+      "parts": [
+        "相",
+        "心"
+      ],
+      "partMeaningsRu": [
+        "взаимный (смотреть)",
+        "сердце"
+      ],
+      "storyRu": "Смотрим сердцем — думаем, хотим.",
+      "en": "think, want",
+      "partMeaningsEn": [
+        "mutual (look)",
+        "heart"
+      ],
+      "storyEn": "Looking with the heart — thinking, wanting."
+    },
+    {
+      "char": "林",
+      "pinyin": "lín",
+      "ru": "лес",
+      "parts": [
+        "木",
+        "木"
+      ],
+      "partMeaningsRu": [
+        "дерево",
+        "дерево"
+      ],
+      "storyRu": "Два дерева — уже лес.",
+      "en": "woods",
+      "partMeaningsEn": [
+        "tree",
+        "tree"
+      ],
+      "storyEn": "Two trees — already a grove."
+    },
+    {
+      "char": "森",
+      "pinyin": "sēn",
+      "ru": "густой лес",
+      "parts": [
+        "木",
+        "木",
+        "木"
+      ],
+      "partMeaningsRu": [
+        "дерево",
+        "дерево",
+        "дерево"
+      ],
+      "storyRu": "Три дерева — густой лес.",
+      "en": "forest",
+      "partMeaningsEn": [
+        "tree",
+        "tree",
+        "tree"
+      ],
+      "storyEn": "Three trees — a dense forest."
+    },
+    {
+      "char": "本",
+      "pinyin": "běn",
+      "ru": "корень; сч. слово для книг",
+      "parts": [
+        "木",
+        "一"
+      ],
+      "partMeaningsRu": [
+        "дерево",
+        "одна черта"
+      ],
+      "storyRu": "Черта у корня дерева — основа.",
+      "en": "root; book measure",
+      "partMeaningsEn": [
+        "tree",
+        "one stroke"
+      ],
+      "storyEn": "A stroke at the tree's root — the basis."
+    },
+    {
+      "char": "起",
+      "pinyin": "qǐ",
+      "ru": "вставать",
+      "parts": [
+        "走",
+        "己"
+      ],
+      "partMeaningsRu": [
+        "бежать",
+        "сам"
+      ],
+      "storyRu": "Сам побежал — встал!",
+      "en": "rise",
+      "partMeaningsEn": [
+        "run",
+        "self"
+      ],
+      "storyEn": "You ran yourself — you're up!"
+    },
+    {
+      "char": "跟",
+      "pinyin": "gēn",
+      "ru": "следовать; пятка",
+      "parts": [
+        "足",
+        "艮"
+      ],
+      "partMeaningsRu": [
+        "нога",
+        "(звук «гэнь»)"
+      ],
+      "storyRu": "Нога + «гэнь» — пятка, следовать.",
+      "en": "follow; heel",
+      "partMeaningsEn": [
+        "foot",
+        "(sound 'gen')"
+      ],
+      "storyEn": "Foot + 'gen' — the heel, to follow."
+    },
+    {
+      "char": "跑",
+      "pinyin": "pǎo",
+      "ru": "бегать",
+      "parts": [
+        "足",
+        "包"
+      ],
+      "partMeaningsRu": [
+        "нога",
+        "обёртка (звук «бао»)"
+      ],
+      "storyRu": "Нога + «бао» — бежим.",
+      "en": "run",
+      "partMeaningsEn": [
+        "foot",
+        "wrap (sound 'bao')"
+      ],
+      "storyEn": "Foot + 'bao' — we run."
+    },
+    {
+      "char": "路",
+      "pinyin": "lù",
+      "ru": "дорога",
+      "parts": [
+        "足",
+        "各"
+      ],
+      "partMeaningsRu": [
+        "нога",
+        "каждый (звук «гэ»)"
+      ],
+      "storyRu": "Ноги всех идут — дорога.",
+      "en": "road",
+      "partMeaningsEn": [
+        "foot",
+        "each (sound 'ge')"
+      ],
+      "storyEn": "Everyone's feet go — a road."
+    },
+    {
+      "char": "這",
+      "pinyin": "zhè",
+      "ru": "этот",
+      "parts": [
+        "文",
+        "辶"
+      ],
+      "partMeaningsRu": [
+        "литература, узор",
+        "движение"
+      ],
+      "storyRu": "Узор рядом (подошёл) — вот этот.",
+      "en": "this",
+      "partMeaningsEn": [
+        "literature, pattern",
+        "movement"
+      ],
+      "storyEn": "A pattern nearby (arrived) — this one here."
+    },
+    {
+      "char": "還",
+      "pinyin": "hái",
+      "ru": "ещё",
+      "parts": [
+        "瞏",
+        "辶"
+      ],
+      "partMeaningsRu": [
+        "(звук «хай/хуань»)",
+        "движение"
+      ],
+      "storyRu": "Движение + «хай» — ещё, снова.",
+      "en": "also, still",
+      "partMeaningsEn": [
+        "(sound 'hai/huan')",
+        "movement"
+      ],
+      "storyEn": "Movement + 'hai' — also, again."
+    },
+    {
+      "char": "晚",
+      "pinyin": "wǎn",
+      "ru": "вечер",
+      "parts": [
+        "日",
+        "免"
+      ],
+      "partMeaningsRu": [
+        "солнце",
+        "освобождать"
+      ],
+      "storyRu": "Солнце уходит — вечер.",
+      "en": "evening",
+      "partMeaningsEn": [
+        "sun",
+        "release"
+      ],
+      "storyEn": "The sun leaves — evening."
+    },
+    {
+      "char": "星",
+      "pinyin": "xīng",
+      "ru": "звезда",
+      "parts": [
+        "日",
+        "生"
+      ],
+      "partMeaningsRu": [
+        "солнце",
+        "рождаться"
+      ],
+      "storyRu": "Рождающиеся «солнышки» ночью — звёзды.",
+      "en": "star",
+      "partMeaningsEn": [
+        "sun",
+        "be born"
+      ],
+      "storyEn": "'Little suns' born at night — stars."
+    },
+    {
+      "char": "果",
+      "pinyin": "guǒ",
+      "ru": "плод",
+      "parts": [
+        "田",
+        "木"
+      ],
+      "partMeaningsRu": [
+        "поле",
+        "дерево"
+      ],
+      "storyRu": "Поле на дереве — плод.",
+      "en": "fruit",
+      "partMeaningsEn": [
+        "field",
+        "tree"
+      ],
+      "storyEn": "A field on a tree — fruit."
+    },
+    {
+      "char": "奶",
+      "pinyin": "nǎi",
+      "ru": "молоко",
+      "parts": [
+        "女",
+        "乃"
+      ],
+      "partMeaningsRu": [
+        "женщина",
+        "(звук «най»)"
+      ],
+      "storyRu": "Женщина + «най» — молоко.",
+      "en": "milk",
+      "partMeaningsEn": [
+        "woman",
+        "(sound 'nai')"
+      ],
+      "storyEn": "Woman + 'nai' — milk."
+    }
+  ],
+  "glossary": [
+    {
+      "part": "女",
+      "ru": "женщина",
+      "en": "woman"
+    },
+    {
+      "part": "馬",
+      "ru": "лошадь",
+      "en": "horse"
+    },
+    {
+      "part": "子",
+      "ru": "ребёнок",
+      "en": "child"
+    },
+    {
+      "part": "日",
+      "ru": "солнце",
+      "en": "sun"
+    },
+    {
+      "part": "月",
+      "ru": "луна",
+      "en": "moon"
+    },
+    {
+      "part": "口",
+      "ru": "рот",
+      "en": "mouth"
+    },
+    {
+      "part": "氵",
+      "ru": "вода (слева)",
+      "en": "water (left)"
+    },
+    {
+      "part": "言",
+      "ru": "речь",
+      "en": "speech"
+    },
+    {
+      "part": "食",
+      "ru": "еда",
+      "en": "food"
+    },
+    {
+      "part": "貝",
+      "ru": "раковина, деньги",
+      "en": "shell, money"
+    },
+    {
+      "part": "金",
+      "ru": "металл",
+      "en": "metal"
+    },
+    {
+      "part": "亻",
+      "ru": "человек (слева)",
+      "en": "person (left)"
+    },
+    {
+      "part": "宀",
+      "ru": "крыша",
+      "en": "roof"
+    },
+    {
+      "part": "艹",
+      "ru": "трава (сверху)",
+      "en": "grass (top)"
+    },
+    {
+      "part": "木",
+      "ru": "дерево",
+      "en": "tree"
+    },
+    {
+      "part": "雨",
+      "ru": "дождь",
+      "en": "rain"
+    },
+    {
+      "part": "門",
+      "ru": "ворота",
+      "en": "gate"
+    },
+    {
+      "part": "手",
+      "ru": "рука",
+      "en": "hand"
+    },
+    {
+      "part": "目",
+      "ru": "глаз",
+      "en": "eye"
+    },
+    {
+      "part": "田",
+      "ru": "поле",
+      "en": "field"
+    },
+    {
+      "part": "力",
+      "ru": "сила",
+      "en": "strength"
+    },
+    {
+      "part": "心",
+      "ru": "сердце",
+      "en": "heart"
+    },
+    {
+      "part": "忄",
+      "ru": "сердце (слева)",
+      "en": "heart (left)"
+    },
+    {
+      "part": "足",
+      "ru": "нога",
+      "en": "foot"
+    },
+    {
+      "part": "辶",
+      "ru": "движение, дорога (снизу)",
+      "en": "movement, walk (bottom)"
+    },
+    {
+      "part": "走",
+      "ru": "бежать",
+      "en": "run"
+    },
+    {
+      "part": "糸",
+      "ru": "шёлк, нить",
+      "en": "silk, thread"
+    },
+    {
+      "part": "土",
+      "ru": "земля",
+      "en": "earth"
+    },
+    {
+      "part": "火",
+      "ru": "огонь",
+      "en": "fire"
+    },
+    {
+      "part": "水",
+      "ru": "вода",
+      "en": "water"
+    }
+  ]
+}

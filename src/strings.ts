@@ -1,0 +1,256 @@
+// All UI chrome strings, English default + Russian.
+export const STRINGS = {
+  // Header
+  'header.task': { en: 'Daily Task', ru: 'Задание дня' },
+  'header.dictionary': { en: 'Dictionary 生詞', ru: 'Словарь 生詞' },
+  'header.games': { en: 'Games 遊戲', ru: 'Игры 遊戲' },
+  'header.pinyinTitle': { en: 'Show/hide pinyin above characters', ru: 'Показать/скрыть пиньинь над иероглифами' },
+  'header.backToCurrent': { en: '← Back to Current Task', ru: '← К текущему заданию' },
+  'header.reviewing': { en: 'Reviewing a completed task', ru: 'Просмотр выполненного задания' },
+  'header.langTitle': { en: 'Язык: English', ru: 'Language: Русский' },
+
+  // App
+  'app.loading': { en: 'Loading your daily task…', ru: 'Загружаю задание дня…' },
+  'app.noTasks': { en: 'No tasks yet', ru: 'Заданий пока нет' },
+  'app.noTasksHint': { en: 'Add a task JSON to data/tasks/ and run npm run db:sync.', ru: 'Добавьте JSON задания в data/tasks/ и выполните npm run db:sync.' },
+
+  // TaskView
+  'task.caughtUpTitle': { en: "You're all caught up! 很好！", ru: 'На сегодня всё! 很好！' },
+  'task.caughtUpBody': {
+    en: "You've completed your current 10-minute task. Ask your tutor to review your results and generate your next session — your writing feedback will appear here too.",
+    ru: 'Текущее 10-минутное задание выполнено. Напишите репетитору, чтобы он разобрал результаты и подготовил следующее занятие — комментарий по письму появится здесь.',
+  },
+  'task.reviewReadonly': { en: "This is a completed task — read-only.", ru: 'Это выполненное задание — только чтение.' },
+  'task.task': { en: 'Task', ru: 'Задание' },
+  'task.min': { en: 'min', ru: 'мин' },
+  'task.answered': { en: 'Answered', ru: 'Отвечено' },
+  'task.submit': { en: 'Submit All Answers', ru: 'Отправить все ответы' },
+
+  // ConfirmModal
+  'confirm.title': { en: 'Submit your answers?', ru: 'Отправить ответы?' },
+  'confirm.body': {
+    en: "Each task can be completed once — you'll immediately see your results and explanations.",
+    ru: 'Задание можно пройти только один раз — сразу после отправки вы увидите результат и разбор каждого ответа.',
+  },
+  'confirm.unanswered': {
+    en: 'unanswered — blank answers will be marked as incorrect.',
+    ru: 'без ответа — пустые ответы будут засчитаны как ошибки.',
+  },
+  'confirm.of': { en: 'of', ru: 'из' },
+  'confirm.cancel': { en: 'Keep working', ru: 'Вернуться к заданию' },
+  'confirm.submit': { en: 'Submit answers', ru: 'Отправить ответы' },
+  'confirm.submitting': { en: 'Submitting…', ru: 'Отправляю…' },
+
+  // Question chrome
+  'status.correct': { en: 'Correct', ru: 'Верно' },
+  'status.incorrect': { en: 'Incorrect', ru: 'Неверно' },
+  'status.toneError': { en: 'Check tones', ru: 'Проверьте тоны' },
+  'status.review': { en: 'Saved for tutor review', ru: 'Отправлено на проверку' },
+  'review.correctAnswer': { en: 'Correct answer:', ru: 'Правильный ответ:' },
+  'review.toneError': { en: 'Your syllables are right, but check the tones. Expected:', ru: 'Слоги верные, но проверьте тоны. Правильно:' },
+
+  // Questions
+  'q.ime': { en: 'Type Chinese with your pinyin keyboard (IME).', ru: 'Вводите иероглифы пиньинь-клавиатурой (IME).' },
+  'q.hint': { en: '提示 Hint', ru: '提示 Подсказка' },
+  'q.hintPrefix': { en: 'Hint · ', ru: 'Подсказка · ' },
+  'q.orderPlaceholder': { en: '點擊下面的詞，排成正確的句子… · Tap the words below', ru: '點擊下面的詞，排成正確的句子… · Нажимайте на слова ниже' },
+  'q.orderAllPlaced': { en: 'All tiles placed — click a tile above to remove it.', ru: 'Все слова на месте — нажмите на слово выше, чтобы убрать его.' },
+  'q.remove': { en: 'Remove', ru: 'Убрать' },
+  'q.writingPlaceholder': { en: '用繁體中文寫下你的句子…', ru: '用繁體中文寫下你的句子…' },
+  'q.imeOrTiles': {
+    en: 'Type Chinese with your pinyin keyboard (IME) — or assemble from words in the grammar section.',
+    ru: 'Вводите иероглифы пиньинь-клавиатурой (IME) — или соберите из слов ниже в разделе грамматики.',
+  },
+  'q.yourAnswer': { en: 'Your answer', ru: 'Ваш ответ' },
+  'q.empty': { en: '(blank)', ru: '（空白）' },
+  'q.modelAnswer': { en: 'Model answer · 範例', ru: 'Образец · 範例' },
+  'q.selfCheck': { en: 'Self-check', ru: 'Самопроверка' },
+  'q.tutorFeedback': { en: 'Tutor feedback · 老師回饋', ru: 'Комментарий репетитора · 老師回饋' },
+  'q.tutorPending': {
+    en: 'Your tutor will leave personalized feedback here when preparing your next task.',
+    ru: 'Репетитор оставит здесь разбор вашего письма при подготовке следующего задания.',
+  },
+  'q.chars': { en: 'chars', ru: '字' },
+
+  // Audio / transcript / speaking
+  'audio.play': { en: 'Play', ru: 'Слушать' },
+  'audio.pause': { en: 'Pause', ru: 'Пауза' },
+  'audio.resume': { en: 'Resume', ru: 'Продолжить' },
+  'audio.replay': { en: 'Replay', ru: 'Ещё раз' },
+  'audio.slow': { en: '0.75x Slow', ru: '0.75x Медленно' },
+  'audio.playing': { en: 'Playing…', ru: 'Слушаем…' },
+  'audio.paused': { en: 'Paused', ru: 'Пауза' },
+  'audio.idle': { en: 'Mandarin audio', ru: 'Аудио на китайском' },
+  'audio.notSupported': { en: 'Speech synthesis is not supported in this browser.', ru: 'Синтез речи не поддерживается в этом браузере.' },
+  'audio.noTW': { en: 'No Taiwan Mandarin (zh-TW) voice found — using', ru: 'Тайваньский голос (zh-TW) не найден — используем' },
+  'audio.noZh': {
+    en: 'No Chinese voice found in this browser — pronunciation may be wrong. Open the app in Chrome or install a Chinese voice.',
+    ru: 'Китайский голос не найден в браузере — произношение может быть неправильным. Откройте приложение в Chrome или установите китайский голос в системе.',
+  },
+  'audio.voice': { en: 'Voice', ru: 'Голос' },
+  'transcript.show': { en: 'Show Transcript 顯示文本 + 拼音', ru: 'Показать текст 顯示文本 + 拼音' },
+  'transcript.hide': { en: 'Hide Transcript 隱藏文本', ru: 'Скрыть текст 隱藏文本' },
+  'transcript.note': {
+    en: 'Click a sentence to hear it again (slow speed) — as many times as you like.',
+    ru: 'Нажмите на предложение, чтобы послушать его ещё раз (медленно) — можно много раз подряд.',
+  },
+  'transcript.listenSentence': { en: 'Listen to this sentence', ru: 'Послушать предложение' },
+  'keyphrases.title': { en: 'Listen first · 先聽一聽', ru: 'Сначала послушайте · 先聽一聽' },
+  'keyphrases.listen': { en: 'Listen', ru: 'Послушать' },
+  'speak.title': { en: 'Repeat aloud · 跟著說', ru: 'Повторите вслух · 跟著說' },
+  'speak.desc': {
+    en: 'Listen to the sentence, press the microphone and repeat. The app shows what it heard.',
+    ru: 'Послушайте предложение, нажмите микрофон и повторите. Приложение покажет, что расслышало.',
+  },
+  'speak.unsupported': {
+    en: 'Speech recognition is not available in this browser — try Chrome. You can still listen and repeat aloud.',
+    ru: 'Распознавание речи недоступно в этом браузере — попробуйте Chrome. Слушать и повторять вслух можно и без него.',
+  },
+  'speak.listen': { en: 'Listen', ru: 'Послушать' },
+  'speak.speak': { en: 'Speak', ru: 'Говорить' },
+  'speak.listening': { en: 'Listening… speak now.', ru: 'Слушаю… говорите.' },
+  'speak.recognized': { en: 'Recognized:', ru: 'Распознано:' },
+  'speak.great': { en: 'Great!', ru: 'Отлично!' },
+  'speak.almost': { en: 'Almost', ru: 'Почти' },
+  'speak.retry': { en: 'try again', ru: 'ещё раз' },
+  'speak.noMic': { en: 'Microphone access denied — allow it in the browser.', ru: 'Нет доступа к микрофону — разрешите его в браузере.' },
+  'speak.error': { en: 'Recognition failed', ru: 'Распознавание не удалось' },
+
+  // Vocab cards (task page)
+  'vocab.title': { en: "Today's words", ru: 'Слова дня' },
+  'vocab.learned': { en: 'learned', ru: 'выучено' },
+  'vocab.instruction': { en: 'Click a card to see pinyin and translation. 🔊 — listen.', ru: 'Нажмите на карточку, чтобы увидеть пиньинь и перевод. 🔊 — послушать.' },
+  'vocab.tap': { en: 'tap…', ru: 'нажмите…' },
+  'vocab.listen': { en: 'Listen', ru: 'Послушать' },
+  'vocab.know': { en: 'know', ru: 'знаю' },
+  'vocab.again': { en: 'again', ru: 'ещё раз' },
+  'vocab.known': { en: '✓ know', ru: '✓ знаю' },
+  'vocab.repeat': { en: 'repeat', ru: 'повторить' },
+
+  // Results
+  'results.title': { en: 'Task complete — well done!', ru: 'Задание выполнено — отлично!' },
+  'results.correct': { en: 'objective questions correct · time', ru: 'правильных ответов · время' },
+  'results.tutorFeedback': { en: 'Tutor feedback · 老師回饋', ru: 'Комментарий репетитора · 老師回饋' },
+  'skill.vocabulary': { en: 'Vocabulary', ru: 'Слова' },
+  'skill.listening': { en: 'Listening', ru: 'Аудирование' },
+  'skill.reading': { en: 'Reading', ru: 'Чтение' },
+  'skill.grammar': { en: 'Grammar', ru: 'Грамматика' },
+  'skill.writing': { en: 'Writing', ru: 'Письмо' },
+
+  // Progress card
+  'progress.title': { en: 'Level Progress', ru: 'Прогресс уровня' },
+  'progress.updated': { en: 'Updated', ru: 'Обновлено' },
+  'progress.path': { en: 'of the way to HSK6', ru: 'пути до HSK6' },
+
+  // Calendar
+  'calendar.title': { en: 'Completion Calendar', ru: 'Календарь занятий' },
+  'calendar.prev': { en: 'Previous month', ru: 'Предыдущий месяц' },
+  'calendar.next': { en: 'Next month', ru: 'Следующий месяц' },
+  'calendar.empty': { en: 'Days with completed tasks will be marked here.', ru: 'Дни с выполненными заданиями будут отмечены здесь.' },
+  'calendar.months': {
+    en: 'January,February,March,April,May,June,July,August,September,October,November,December',
+    ru: 'Январь,Февраль,Март,Апрель,Май,Июнь,Июль,Август,Сентябрь,Октябрь,Ноябрь,Декабрь',
+  },
+  'calendar.weekdays': { en: 'Mo,Tu,We,Th,Fr,Sa,Su', ru: 'Пн,Вт,Ср,Чт,Пт,Сб,Вс' },
+
+  // Reading passage
+  'reading.note': { en: 'Underlined words are clickable: pinyin and meaning.', ru: 'Подчёркнутые слова — кликабельны: пиньинь и перевод.' },
+
+  // Dictionary
+  'dict.title': { en: 'My Dictionary 生詞', ru: 'Мой словарь 生詞' },
+  'dict.subtitle': { en: 'words · examples and pronunciation · add your own', ru: 'слов · примеры и произношение · добавляйте свои слова из уроков' },
+  'dict.add': { en: '+ Add word', ru: '+ Добавить слово' },
+  'dict.hideForm': { en: 'Hide form', ru: 'Скрыть форму' },
+  'dict.search': { en: 'Search: characters, pinyin or translation…', ru: 'Поиск: иероглифы, пиньинь или перевод…' },
+  'dict.loading': { en: 'Loading dictionary…', ru: 'Загружаю словарь…' },
+  'dict.error': { en: 'Failed to load the dictionary.', ru: 'Не удалось загрузить словарь.' },
+  'dict.custom': { en: 'Added by me', ru: 'Добавленные мной' },
+  'dict.lessons': { en: 'From lessons and tasks', ru: 'Из уроков и заданий' },
+  'dict.notFound': { en: 'Nothing found.', ru: 'Ничего не найдено.' },
+  'dict.delete': { en: 'delete', ru: 'удалить' },
+  'dict.deleteTitle': { en: 'Delete word', ru: 'Удалить слово' },
+  'dict.listenWord': { en: 'Listen to the word', ru: 'Послушать слово' },
+  'dict.listenExample': { en: 'Listen to the example', ru: 'Послушать пример' },
+  'form.zh': { en: 'Characters *', ru: 'Иероглифы *' },
+  'form.pinyin': { en: 'Pinyin with tones *', ru: 'Пиньинь с тонами *' },
+  'form.auto': { en: 'auto-fill', ru: 'заполнить авто' },
+  'form.translation': { en: 'Translation (EN) *', ru: 'Перевод (RU) *' },
+  'form.translation2': { en: 'Translation (RU)', ru: 'Перевод (EN)' },
+  'form.example': { en: 'Example (characters)', ru: 'Пример (иероглифы)' },
+  'form.exampleRu': { en: 'Example translation', ru: 'Перевод примера' },
+  'form.save': { en: 'Add to dictionary', ru: 'Добавить в словарь' },
+  'form.saving': { en: 'Saving…', ru: 'Сохраняю…' },
+  'form.error': { en: 'Failed to save the word.', ru: 'Не удалось сохранить слово.' },
+
+  // Games
+  'games.title': { en: 'Games 遊戲', ru: 'Игры 遊戲' },
+  'games.subtitle': {
+    en: 'Train your characters: telling lookalikes apart, component breakdown, stroke writing and vocabulary. Sessions with 70%+ accuracy raise the Vocabulary score in your tracker.',
+    ru: 'Тренируем иероглифы: различение похожих, разбор на компоненты, письмо по чертам и словарь. Хорошие результаты (70%+) поднимают оценку «Слова» в трекере.',
+  },
+  'games.play': { en: 'Play →', ru: 'Играть →' },
+  'games.back': { en: '← Games', ru: '← К играм' },
+  'games.correct': { en: 'correct', ru: 'верно' },
+  'games.next': { en: 'Next →', ru: 'Дальше →' },
+  'games.result': { en: 'Results', ru: 'Результат' },
+  'games.restart': { en: 'Play again', ru: 'Ещё раз' },
+  'games.toGames': { en: 'To games', ru: 'К играм' },
+  'games.of': { en: 'of', ru: 'из' },
+  'games.resultExcellent': { en: 'Excellent! 太好了！', ru: 'Отлично! 太好了！' },
+  'games.resultGood': { en: 'Good! 很好！', ru: 'Хорошо! 很好！' },
+  'games.resultOk': { en: 'Not bad — one more?', ru: 'Неплохо — ещё разок?' },
+  'games.trackerApplied': { en: 'Progress tracker: Vocabulary →', ru: 'Трекер прогресса: словарный запас →' },
+  'games.trackerHint': { en: 'Sessions with 70%+ accuracy raise the Vocabulary score.', ru: 'При точности 70%+ результат поднимет оценку «Слова» в трекере.' },
+  'games.listen': { en: 'Listen', ru: 'Послушать' },
+  'games.listenOption': { en: 'Listen to this option', ru: 'Послушать вариант' },
+  'games.loadingChars': { en: 'Preparing characters…', ru: 'Готовлю иероглифы…' },
+  'games.loadingCards': { en: 'Preparing cards…', ru: 'Готовлю карточки…' },
+
+  'lookalike.title': { en: 'Lookalikes? 找不同', ru: 'Одно лицо? 找不同' },
+  'lookalike.instruction': { en: 'Find the character by pinyin and meaning:', ru: 'Найдите иероглиф по пиньиню и переводу:' },
+  'lookalike.correct': { en: 'Correct!', ru: 'Верно!' },
+  'lookalike.wrong': { en: 'Wrong — the answer is', ru: 'Неверно — правильный ответ' },
+
+  'build.title': { en: 'Character Builder 拼字', ru: 'Конструктор 拼字' },
+  'build.assemble': { en: 'Assemble the character from components:', ru: 'Соберите иероглиф из компонентов:' },
+  'build.decompose': { en: 'Which components make up this character?', ru: 'Из каких компонентов состоит этот иероглиф?' },
+  'build.check': { en: 'Check', ru: 'Проверить' },
+  'build.correct': { en: 'Correct!', ru: 'Верно!' },
+  'build.wrong': { en: 'Correct:', ru: 'Правильно:' },
+
+  'strokes.title': { en: 'Stroke Practice 寫字', ru: 'Прописи 寫字' },
+  'strokes.write': { en: 'Write it yourself →', ru: 'Писать сам →' },
+  'strokes.draw': { en: 'Draw the strokes in order right on the pad.', ru: 'Рисуйте черты по порядку прямо на поле.' },
+  'strokes.perfect': { en: 'Perfect — no mistakes!', ru: 'Идеально — ни одной ошибки!' },
+  'strokes.great': { en: 'Great — just', ru: 'Отлично — всего' },
+  'strokes.mistake1': { en: 'mistake.', ru: 'ошибка.' },
+  'strokes.done': { en: 'Done —', ru: 'Готово —' },
+  'strokes.mistakes': { en: 'mistakes. Watch the animation again.', ru: 'ошибок. Посмотрите анимацию ещё раз.' },
+  'strokes.retry': { en: 'Try again', ru: 'Ещё раз' },
+  'strokes.next': { en: 'Next character →', ru: 'Следующий иероглиф →' },
+  'strokes.noData': { en: 'No stroke data for this character.', ru: 'Нет данных о чертах для этого иероглифа.' },
+  'strokes.char': { en: 'character', ru: 'иероглиф' },
+
+  'memory.title': { en: 'Pairs 記憶遊戲', ru: 'Пары 記憶遊戲' },
+  'memory.instruction': { en: 'Match pairs: character ↔ translation. Characters are read aloud when flipped.', ru: 'Найдите пары: иероглиф ↔ перевод. Иероглиф озвучивается при открытии.' },
+  'memory.misses': { en: 'misses', ru: 'промахов' },
+
+  'riddles.title': { en: 'Guess the Word 猜詞', ru: 'Угадай слово 猜詞' },
+  'riddles.instruction': { en: 'Listen to the hints in Chinese and guess the word. Translations and pinyin are available.', ru: 'Слушайте подсказки на китайском и угадайте слово. Можно открыть перевод подсказки.' },
+  'riddles.more': { en: '+ another hint', ru: '+ ещё подсказка' },
+  'riddles.choose': { en: 'Choose the word:', ru: 'Выберите слово:' },
+  'riddles.correct': { en: 'Correct!', ru: 'Верно!' },
+  'riddles.answer': { en: 'It is', ru: 'Это' },
+  'riddles.listenAgain': { en: 'listen again', ru: 'послушать ещё раз' },
+
+  // Game menu cards
+  'game.lookalike.desc': { en: 'Pick the right character among almost identical ones: 買/賣, 渴/喝, 東/車…', ru: 'Найдите нужный иероглиф среди почти одинаковых: 買/賣, 渴/喝, 東/車…' },
+  'game.build.desc': { en: 'Assemble characters from components and break them down: 女 + 馬 = 媽.', ru: 'Собирайте иероглифы из компонентов и разбирайте на части: 女 + 馬 = 媽.' },
+  'game.strokes.desc': { en: 'Stroke order with animation, then draw it yourself — the app checks you.', ru: 'Порядок черт с анимацией, потом рисуете сами — приложение проверяет.' },
+  'game.memory.desc': { en: 'Classic memory game: character ↔ translation, with audio.', ru: 'Классическая игра на память: иероглиф ↔ перевод, с озвучкой.' },
+  'game.riddles.desc': { en: 'Listen to simple Chinese descriptions and guess the word from your dictionary.', ru: 'Слушайте описание на простом китайском и угадывайте слово из вашего словаря.' },
+  'game.min2': { en: '~2 min', ru: '~2 мин' },
+  'game.min3': { en: '~3 min', ru: '~3 мин' },
+} as const;
+
+export type StringKey = keyof typeof STRINGS;

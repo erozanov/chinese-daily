@@ -1,0 +1,37 @@
+{
+  "name": "chinese-daily",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Chinese Daily (每日中文 · 繁體) — a calm 10-minute-a-day Traditional Chinese learning app (HSK1 → HSK6)",
+  "scripts": {
+    "dev": "concurrently -k -n server,client \"npm:dev:server\" \"npm:dev:client\"",
+    "dev:server": "tsx watch server/index.ts",
+    "dev:client": "vite",
+    "build": "tsc --noEmit && tsc --noEmit -p tsconfig.server.json && vite build",
+    "build:demo": "vite build",
+    "preview": "vite preview",
+    "db:sync": "tsx server/sync.ts",
+    "tutor:status": "tsx server/tutor-status.ts"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "hanzi-writer": "^3.7.3",
+    "pinyin-pro": "^3.29.5",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.4",
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.14.0",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.2",
+    "tailwindcss": "^4.1.4",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  }
+}

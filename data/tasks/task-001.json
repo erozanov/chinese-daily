@@ -1,0 +1,574 @@
+{
+  "id": "task-001",
+  "sequence": 1,
+  "title": "星期六去買東西",
+  "subtitle": "Дни недели и время, покупки и цены, счётные слова — по вашим урокам 4–7",
+  "targetHsk": "HSK1",
+  "estimatedMinutes": 10,
+  "focusTopics": [
+    "日期與時間",
+    "買東西與價格",
+    "量詞"
+  ],
+  "createdAt": "2026-12-03",
+  "vocabulary": [
+    {
+      "zh": "週末",
+      "pinyin": "zhōumò",
+      "ru": "выходные",
+      "en": "weekend"
+    },
+    {
+      "zh": "起床",
+      "pinyin": "qǐchuáng",
+      "ru": "вставать",
+      "en": "get up"
+    },
+    {
+      "zh": "買東西",
+      "pinyin": "mǎi dōngxi",
+      "ru": "покупать вещи; идти за покупками",
+      "en": "go shopping"
+    },
+    {
+      "zh": "蘋果",
+      "pinyin": "píngguǒ",
+      "ru": "яблоко",
+      "en": "apple"
+    },
+    {
+      "zh": "斤",
+      "pinyin": "jīn",
+      "ru": "цзинь (мера веса, 500 г)",
+      "en": "jin (500 g)"
+    },
+    {
+      "zh": "塊",
+      "pinyin": "kuài",
+      "ru": "юань (разговорное)",
+      "en": "yuan (colloquial)"
+    },
+    {
+      "zh": "瓶",
+      "pinyin": "píng",
+      "ru": "бутылка (счётное слово)",
+      "en": "bottle (measure word)"
+    },
+    {
+      "zh": "礦泉水",
+      "pinyin": "kuàngquánshuǐ",
+      "ru": "минеральная вода",
+      "en": "mineral water"
+    },
+    {
+      "zh": "麵包",
+      "pinyin": "miànbāo",
+      "ru": "хлеб, булка",
+      "en": "bread, bun"
+    },
+    {
+      "zh": "一共",
+      "pinyin": "yígòng",
+      "ru": "всего, итого",
+      "en": "in total, altogether"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sec-warmup",
+      "type": "warmup",
+      "title": "暖身 Разминка",
+      "estimatedMinutes": 2,
+      "instructions": "Быстрое повторение: даты, время и цены.",
+      "keyPhrases": [
+        {
+          "zh": "今天星期六。",
+          "ru": "Сегодня суббота.",
+          "en": "Today is Saturday."
+        },
+        {
+          "zh": "我早上九點起床。",
+          "ru": "Я встаю в девять утра.",
+          "en": "I get up at nine in the morning."
+        }
+      ],
+      "media": null,
+      "readingPassage": null,
+      "questions": [
+        {
+          "id": "q1",
+          "kind": "multiple_choice",
+          "skillTag": "vocabulary",
+          "prompt": "「週末」是什麼意思？",
+          "promptRu": "Что значит 「週末」?",
+          "options": [
+            {
+              "id": "a",
+              "text": "星期一",
+              "ru": "понедельник",
+              "en": "Monday"
+            },
+            {
+              "id": "b",
+              "text": "星期六和星期日",
+              "ru": "суббота и воскресенье",
+              "en": "Saturday and Sunday"
+            },
+            {
+              "id": "c",
+              "text": "每天晚上",
+              "ru": "каждый вечер",
+              "en": "Every evening"
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "「週末 zhōumò」— это 星期六和星期日 (суббота и воскресенье); 「週一」 — понедельник.",
+          "explanationEn": "「週末 zhōumò」 means 星期六和星期日 (Saturday and Sunday); 「週一」 is Monday.",
+          "promptEn": "What does 「週末」 mean?"
+        },
+        {
+          "id": "q2",
+          "kind": "multiple_choice",
+          "skillTag": "vocabulary",
+          "prompt": "「兩塊五」是多少錢？",
+          "promptRu": "Сколько это — 「兩塊五」?",
+          "options": [
+            {
+              "id": "a",
+              "text": "2.5 元",
+              "ru": "2,5 юаня",
+              "en": "2.5 yuan"
+            },
+            {
+              "id": "b",
+              "text": "25 元",
+              "ru": "25 юаней",
+              "en": "25 yuan"
+            },
+            {
+              "id": "c",
+              "text": "5.2 元",
+              "ru": "5,2 юаня",
+              "en": "5.2 yuan"
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "「兩塊五」= 兩塊五毛 = 2,5 元. Цифра после 塊 — это мао (0,5 元), поэтому 2,5 元, а не 25 元.",
+          "explanationEn": "「兩塊五」= 兩塊五毛 = 2.5 yuan. The digit after 塊 is mao (0.5 yuan), so it's 2.5, not 25.",
+          "promptEn": "How much money is 「兩塊五」?"
+        }
+      ],
+      "titleEn": "暖身 Warm-up",
+      "instructionsEn": "Quick review: days, time and prices."
+    },
+    {
+      "id": "sec-listening",
+      "type": "listening",
+      "title": "聽力理解 Аудирование",
+      "estimatedMinutes": 2.5,
+      "instructions": "Сначала послушайте целиком, потом откройте текст с пиньинем и пройдитесь по предложениям. Потом ответьте на вопросы.",
+      "media": {
+        "lang": "zh-TW",
+        "rateDefault": 0.95,
+        "rateSlow": 0.75,
+        "transcript": "今天星期六，我早上九點起床。十點，我和朋友去買東西。蘋果十塊錢三斤，我要三斤。我們還要兩瓶礦泉水和一個麵包。下午三點，我們一起去吃飯。",
+        "transcriptRu": "Сегодня суббота. Я встал в девять утра. В десять мы с другом пошли за покупками. Яблоки — 10 юаней за 3 цзиня, я взял три цзиня. Ещё мы взяли две бутылки минералки и один хлеб. В три часа дня мы вместе пошли поесть.",
+        "speakerNotes": "日常敘述，自然台灣口音"
+      },
+      "readingPassage": null,
+      "questions": [
+        {
+          "id": "q3",
+          "kind": "multiple_choice",
+          "skillTag": "listening",
+          "prompt": "他們幾點去買東西？",
+          "promptRu": "Во сколько они пошли за покупками?",
+          "options": [
+            {
+              "id": "a",
+              "text": "九點",
+              "ru": "в 9:00",
+              "en": "At 9:00"
+            },
+            {
+              "id": "b",
+              "text": "十點",
+              "ru": "в 10:00",
+              "en": "At 10:00"
+            },
+            {
+              "id": "c",
+              "text": "三點",
+              "ru": "в 3:00",
+              "en": "At 3:00"
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "В аудио: 「十點，我和朋友去買東西」. Девять — это время подъёма (九點起床), три — время обеда (三點吃飯).",
+          "explanationEn": "The audio says: 「十點，我和朋友去買東西」. Nine is the wake-up time (九點起床), three is lunch time (三點吃飯).",
+          "promptEn": "What time do they go shopping?"
+        },
+        {
+          "id": "q4",
+          "kind": "multiple_choice",
+          "skillTag": "listening",
+          "prompt": "蘋果多少錢？",
+          "promptRu": "Сколько стоят яблоки?",
+          "options": [
+            {
+              "id": "a",
+              "text": "十塊錢三斤",
+              "ru": "10 юаней за 3 цзиня",
+              "en": "10 yuan for 3 jin"
+            },
+            {
+              "id": "b",
+              "text": "三塊錢十斤",
+              "ru": "3 юаня за 10 цзиней",
+              "en": "3 yuan for 10 jin"
+            },
+            {
+              "id": "c",
+              "text": "十塊錢一斤",
+              "ru": "10 юаней за 1 цзинь",
+              "en": "10 yuan for 1 jin"
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "В аудио: 「蘋果十塊錢三斤」. Порядок: сначала цена (十塊錢), потом количество (三斤).",
+          "explanationEn": "The audio says: 「蘋果十塊錢三斤」. The format is price + quantity: 十塊錢 → 三斤.",
+          "promptEn": "How much are the apples?"
+        },
+        {
+          "id": "q5",
+          "kind": "fill_blank",
+          "skillTag": "listening",
+          "prompt": "聽寫：打出你聽到的詞（拼音，帶聲調）。",
+          "promptRu": "Диктант: напишите услышанное слово пиньинем с тонами.",
+          "sentenceTemplate": "音檔中說「一個___」。",
+          "sentenceRu": "В аудио говорится «один ___ (хлеб)».",
+          "hint": "一種食物",
+          "hintRu": "еда — хлеб",
+          "answerMode": "pinyin",
+          "acceptedAnswers": [
+            "miànbāo",
+            "mian4bao1",
+            "miàn bāo",
+            "mian4 bao1"
+          ],
+          "strictTones": true,
+          "explanation": "В аудио: 「一個麵包」. 麵包 miànbāo: 「麵」 — 4-й тон, 「包」 — 1-й тон.",
+          "explanationEn": "The audio says 「一個麵包」. 麵包 miànbāo: 「麵」 is 4th tone, 「包」 is 1st tone.",
+          "promptEn": "Dictation: type the word you heard (pinyin with tone marks).",
+          "sentenceEn": "The audio says \"one ___ (bread roll)\".",
+          "hintEn": "a kind of food — bread"
+        }
+      ],
+      "titleEn": "聽力理解 Listening",
+      "instructionsEn": "First listen to the whole audio, then open the transcript with pinyin and go through the sentences. Then answer the questions."
+    },
+    {
+      "id": "sec-reading",
+      "type": "reading",
+      "title": "閱讀理解 Чтение",
+      "estimatedMinutes": 2,
+      "instructions": "Прочитайте короткий текст. Подчёркнутые слова кликабельны — там пиньинь и перевод.",
+      "media": null,
+      "readingPassage": {
+        "title": "買東西",
+        "paragraphs": [
+          "下午，雪麗和朋友去買東西。西瓜十塊錢一個，蘋果六塊錢一個。",
+          "雪麗要一個西瓜，還要三個蘋果，一共二十八塊錢。朋友要兩瓶礦泉水，還要一個麵包。"
+        ],
+        "glossary": [
+          {
+            "term": "還要",
+            "pinyin": "háiyào",
+            "meaning": "also want; want more",
+            "meaningRu": "ещё хочу; также взять"
+          },
+          {
+            "term": "一共",
+            "pinyin": "yígòng",
+            "meaning": "in total, altogether",
+            "meaningRu": "всего, итого"
+          },
+          {
+            "term": "礦泉水",
+            "pinyin": "kuàngquánshuǐ",
+            "meaning": "mineral water",
+            "meaningRu": "минеральная вода"
+          },
+          {
+            "term": "瓶",
+            "pinyin": "píng",
+            "meaning": "bottle (measure word)",
+            "meaningRu": "бутылка (счётное слово)"
+          }
+        ]
+      },
+      "questions": [
+        {
+          "id": "q6",
+          "kind": "multiple_choice",
+          "skillTag": "reading",
+          "prompt": "西瓜多少錢一個？",
+          "promptRu": "Сколько стоит один арбуз?",
+          "options": [
+            {
+              "id": "a",
+              "text": "十塊錢",
+              "ru": "10 юаней",
+              "en": "10 yuan"
+            },
+            {
+              "id": "b",
+              "text": "六塊錢",
+              "ru": "6 юаней",
+              "en": "6 yuan"
+            },
+            {
+              "id": "c",
+              "text": "二十八塊錢",
+              "ru": "28 юаней",
+              "en": "28 yuan"
+            }
+          ],
+          "correctOptionId": "a",
+          "explanation": "В тексте: 「西瓜十塊錢一個」. Шесть юаней — это цена одного яблока.",
+          "explanationEn": "The text says 「西瓜十塊錢一個」. Six yuan is the price of one apple.",
+          "promptEn": "How much is one watermelon?"
+        },
+        {
+          "id": "q7",
+          "kind": "multiple_choice",
+          "skillTag": "reading",
+          "prompt": "雪麗要幾個蘋果？",
+          "promptRu": "Сколько яблок хочет Сюэли?",
+          "options": [
+            {
+              "id": "a",
+              "text": "一個",
+              "ru": "одно",
+              "en": "One"
+            },
+            {
+              "id": "b",
+              "text": "兩個",
+              "ru": "два",
+              "en": "Two"
+            },
+            {
+              "id": "c",
+              "text": "三個",
+              "ru": "три",
+              "en": "Three"
+            }
+          ],
+          "correctOptionId": "c",
+          "explanation": "В тексте: 「還要三個蘋果」. Одно — это арбуз.",
+          "explanationEn": "The text says 「還要三個蘋果」. One is the watermelon.",
+          "promptEn": "How many apples does Xueli want?"
+        },
+        {
+          "id": "q8",
+          "kind": "multiple_choice",
+          "skillTag": "reading",
+          "prompt": "雪麗的東西一共多少錢？",
+          "promptRu": "Сколько всего стоят покупки Сюэли?",
+          "options": [
+            {
+              "id": "a",
+              "text": "二十六塊錢",
+              "ru": "26 юаней",
+              "en": "26 yuan"
+            },
+            {
+              "id": "b",
+              "text": "二十八塊錢",
+              "ru": "28 юаней",
+              "en": "28 yuan"
+            },
+            {
+              "id": "c",
+              "text": "三十塊錢",
+              "ru": "30 юаней",
+              "en": "30 yuan"
+            }
+          ],
+          "correctOptionId": "b",
+          "explanation": "В тексте прямо сказано 「一共二十八塊錢」. Проверим: арбуз 10 + яблоки 6×3=18 → 28 元.",
+          "explanationEn": "The text says it directly: 「一共二十八塊錢」. Check: watermelon 10 + apples 6×3=18 → 28 yuan.",
+          "promptEn": "How much do Xueli's things cost in total?"
+        }
+      ],
+      "titleEn": "閱讀理解 Reading",
+      "instructionsEn": "Read the short text. Underlined words are clickable — pinyin and translation inside."
+    },
+    {
+      "id": "sec-grammar",
+      "type": "grammar",
+      "title": "語法練習 Грамматика",
+      "estimatedMinutes": 2,
+      "instructions": "Закрепляем: 嗎 (вопрос), 瓶 (счётное слово), 多少 и порядок слов времени.",
+      "keyPhrases": [
+        {
+          "zh": "你餓嗎？",
+          "ru": "Ты голоден? (嗎 делает вопрос «да/нет»)",
+          "en": "Are you hungry? (嗎 makes a yes/no question)"
+        },
+        {
+          "zh": "我要兩瓶礦泉水。",
+          "ru": "Мне две бутылки минералки. (число + 瓶 + существительное)",
+          "en": "I want two bottles of mineral water. (number + 瓶 + noun)"
+        }
+      ],
+      "media": null,
+      "readingPassage": null,
+      "questions": [
+        {
+          "id": "q9",
+          "kind": "fill_blank",
+          "skillTag": "grammar",
+          "prompt": "填上正確的助詞。",
+          "promptRu": "Вставьте нужную частицу.",
+          "sentenceTemplate": "你餓___？",
+          "sentenceRu": "Ты голоден?",
+          "hint": "疑問助詞",
+          "hintRu": "частица вопроса «да/нет»",
+          "answerMode": "characters",
+          "acceptedAnswers": [
+            "嗎"
+          ],
+          "strictTones": true,
+          "explanation": "Добавляем 嗎 к утверждению: 你餓 → 你餓嗎？ В вопросе 很 обычно не нужно.",
+          "explanationEn": "Add 嗎 to a statement to make a yes/no question: 你餓 → 你餓嗎？ Note that 很 is usually dropped in questions.",
+          "promptEn": "Fill in the correct particle.",
+          "sentenceEn": "Are you hungry?",
+          "hintEn": "yes/no question particle"
+        },
+        {
+          "id": "q10",
+          "kind": "fill_blank",
+          "skillTag": "grammar",
+          "prompt": "填上正確的量詞。",
+          "promptRu": "Вставьте правильное счётное слово.",
+          "sentenceTemplate": "我要兩___礦泉水。",
+          "sentenceRu": "Мне две ___ минеральной воды.",
+          "hint": "瓶裝液體",
+          "hintRu": "счётное слово для бутылок",
+          "answerMode": "characters",
+          "acceptedAnswers": [
+            "瓶"
+          ],
+          "strictTones": true,
+          "explanation": "Минеральная вода считается бутылками: 兩瓶礦泉水. Хлеб — штуками: 一個麵包.",
+          "explanationEn": "Mineral water is counted in bottles: 兩瓶礦泉水. Bread is counted in pieces: 一個麵包.",
+          "promptEn": "Fill in the correct measure word.",
+          "sentenceEn": "I want two ___ of mineral water.",
+          "hintEn": "measure word for bottled liquids"
+        },
+        {
+          "id": "q11",
+          "kind": "fill_blank",
+          "skillTag": "grammar",
+          "prompt": "填上正確的疑問詞。",
+          "promptRu": "Вставьте правильное вопросительное слово.",
+          "sentenceTemplate": "你的電話號碼是___？",
+          "sentenceRu": "Какой у тебя номер телефона?",
+          "hint": "詢問數字",
+          "hintRu": "вопрос о числе (сколько / какой)",
+          "answerMode": "characters",
+          "acceptedAnswers": [
+            "多少"
+          ],
+          "strictTones": true,
+          "explanation": "О номере телефона, цене или больших числах спрашиваем с 多少: 你的電話號碼是多少？",
+          "explanationEn": "We ask about phone numbers, prices or larger numbers with 多少: 你的電話號碼是多少？",
+          "promptEn": "Fill in the correct question word.",
+          "sentenceEn": "What is your phone number?",
+          "hintEn": "question word for numbers (how many / what number)"
+        },
+        {
+          "id": "q12",
+          "kind": "sentence_order",
+          "skillTag": "grammar",
+          "prompt": "把詞排成正確的句子。",
+          "promptRu": "Соберите предложение из слов.",
+          "tokens": [
+            "我",
+            "明天",
+            "早上",
+            "七點",
+            "吃早飯"
+          ],
+          "correctOrder": [
+            "我",
+            "明天",
+            "早上",
+            "七點",
+            "吃早飯"
+          ],
+          "acceptedSentences": [
+            "我明天早上七點吃早飯",
+            "明天早上我七點吃早飯"
+          ],
+          "explanation": "Время можно ставить после подлежащего или в начало; порядок от большего к меньшему: 明天 → 早上 → 七點.",
+          "explanationEn": "Time words can go after the subject or at the start; order from big to small: 明天 → 早上 → 七點.",
+          "promptEn": "Put the words in the correct order to make a sentence."
+        }
+      ],
+      "titleEn": "語法練習 Grammar",
+      "instructionsEn": "Practice: 嗎 (question), 瓶 (measure word), 多少 and time word order."
+    },
+    {
+      "id": "sec-writing",
+      "type": "writing",
+      "title": "短文寫作 Письмо (по желанию)",
+      "estimatedMinutes": 1.5,
+      "instructions": "Напишите 2–3 предложения пиньинь-клавиатурой. Можно опираться на фразы ниже. Если сложно — оставьте пустым и отправьте задание.",
+      "keyPhrases": [
+        {
+          "zh": "今天星期…",
+          "ru": "Сегодня … (день недели)",
+          "en": "Today is … (day of week)"
+        },
+        {
+          "zh": "我早上…點起床。",
+          "ru": "Я встаю в … утра.",
+          "en": "I get up at … in the morning."
+        },
+        {
+          "zh": "我想買…",
+          "ru": "Я хочу купить …",
+          "en": "I want to buy …"
+        }
+      ],
+      "media": null,
+      "readingPassage": null,
+      "questions": [
+        {
+          "id": "q13",
+          "kind": "short_writing",
+          "skillTag": "writing",
+          "prompt": "寫 2–3 個句子：今天星期幾？你幾點起床？你想買什麼？",
+          "promptRu": "Напишите 2–3 предложения: какой сегодня день? Во сколько вы встали? Что хотите купить?",
+          "minChars": 25,
+          "suggestedMaxChars": 60,
+          "modelAnswer": "今天星期六。我早上九點起床。我想買兩瓶礦泉水和一個麵包。",
+          "selfCheckCriteria": [
+            "День недели сказан через 星期… (今天星期六)?",
+            "Время стоит после подлежащего, перед глаголом (我早上九點起床)?",
+            "Использованы 想/要 + счётное слово (兩瓶…, 一個…)?",
+            "Только традиционные иероглифы (買, а не 买; 麵, а не 面)?"
+          ],
+          "explanation": "Ваш ответ сохранён — репетитор разберёт его при подготовке следующего задания.",
+          "promptEn": "Write 2–3 sentences: What day is it today? What time do you get up? What do you want to buy?"
+        }
+      ],
+      "titleEn": "短文寫作 Writing (optional)",
+      "instructionsEn": "Write 2–3 sentences with your pinyin keyboard. You can use the phrases below as frames. If it is hard — leave it blank and submit anyway."
+    }
+  ],
+  "subtitleEn": "Days & time, shopping & prices, measure words — built on your Lessons 4–7"
+}

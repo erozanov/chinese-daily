@@ -1,0 +1,702 @@
+[
+  {
+    "word": "買",
+    "pinyin": "mǎi",
+    "ru": "покупать",
+    "options": [
+      "買",
+      "賣",
+      "貝",
+      "見"
+    ],
+    "hintRu": "買 = сверху сетка 罒, снизу 貝 (деньги). У 賣 ещё есть 士 сверху.",
+    "en": "buy",
+    "hintEn": "買 = net 罒 on top, 貝 (money/shell) below. 賣 has an extra 士 on top."
+  },
+  {
+    "word": "賣",
+    "pinyin": "mài",
+    "ru": "продавать",
+    "options": [
+      "賣",
+      "買",
+      "貝",
+      "貴"
+    ],
+    "hintRu": "賣 = 士 + 買: «продавать» — это «покупать» с добавкой сверху.",
+    "en": "sell",
+    "hintEn": "賣 = 士 + 買: 'sell' is 'buy' with an addition on top."
+  },
+  {
+    "word": "渴",
+    "pinyin": "kě",
+    "ru": "хотеть пить",
+    "options": [
+      "渴",
+      "喝",
+      "吃",
+      "叫"
+    ],
+    "hintRu": "渴 с каплями воды 氵 слева — хочется воды. У 喝 рот 口 — пить ртом.",
+    "en": "thirsty",
+    "hintEn": "渴 has water drops 氵 on the left — you want water. 喝 has a mouth 口 — drink with your mouth."
+  },
+  {
+    "word": "喝",
+    "pinyin": "hē",
+    "ru": "пить",
+    "options": [
+      "喝",
+      "渴",
+      "吃",
+      "品"
+    ],
+    "hintRu": "喝 = рот 口 + 曷. Пьём ртом! А 渴 (жажда) — с водой 氵.",
+    "en": "drink",
+    "hintEn": "喝 = mouth 口 + 曷. We drink with the mouth! 渴 (thirst) takes water 氵."
+  },
+  {
+    "word": "東",
+    "pinyin": "dōng",
+    "ru": "восток",
+    "options": [
+      "東",
+      "車",
+      "西",
+      "南"
+    ],
+    "hintRu": "東 и 車 отличаются серединой: в 東 внутри 日 без перекладин 車.",
+    "en": "east",
+    "hintEn": "東 and 車 differ in the middle: 東 has 日 without the 車 crossbars."
+  },
+  {
+    "word": "你",
+    "pinyin": "nǐ",
+    "ru": "ты",
+    "options": [
+      "你",
+      "他",
+      "她",
+      "們"
+    ],
+    "hintRu": "你 = человек 亻+ 爾. 他 = 亻+ 也, 她 = 女 + 也.",
+    "en": "you",
+    "hintEn": "你 = person 亻+ 爾. 他 = 亻+ 也, 她 = 女 + 也."
+  },
+  {
+    "word": "她",
+    "pinyin": "tā",
+    "ru": "она",
+    "options": [
+      "她",
+      "他",
+      "媽",
+      "好"
+    ],
+    "hintRu": "Она — с женщиной 女 слева: 她. Он — с человеком 亻: 他.",
+    "en": "she",
+    "hintEn": "She takes the woman 女 on the left: 她. He takes the person 亻: 他."
+  },
+  {
+    "word": "媽",
+    "pinyin": "mā",
+    "ru": "мама",
+    "options": [
+      "媽",
+      "嗎",
+      "馬",
+      "罵"
+    ],
+    "hintRu": "媽 = женщина 女 + лошадь 馬 (даёт звук «ма»). 嗎 — вопрос, 罵 — ругать.",
+    "en": "mom",
+    "hintEn": "媽 = woman 女 + horse 馬 (gives the sound 'ma'). 嗎 is a question, 罵 is to scold."
+  },
+  {
+    "word": "馬",
+    "pinyin": "mǎ",
+    "ru": "лошадь",
+    "options": [
+      "馬",
+      "媽",
+      "嗎",
+      "罵"
+    ],
+    "hintRu": "馬 — сама лошадь, 3-й тон. К ней добавляют компоненты: 媽、嗎、罵.",
+    "en": "horse",
+    "hintEn": "馬 is the horse itself, 3rd tone. Components attach to it: 媽、嗎、罵."
+  },
+  {
+    "word": "飯",
+    "pinyin": "fàn",
+    "ru": "еда, приём пищи",
+    "options": [
+      "飯",
+      "餓",
+      "館",
+      "飲"
+    ],
+    "hintRu": "Все с 食 (еда). 飯 = 食 + 反. У 餓 справа 我, у 館 — 官, у 飲 — 欠.",
+    "en": "food, meal",
+    "hintEn": "All have 食 (food). 飯 = 食 + 反. 餓 has 我 on the right, 館 has 官, 飲 has 欠."
+  },
+  {
+    "word": "餓",
+    "pinyin": "è",
+    "ru": "голодный",
+    "options": [
+      "餓",
+      "飯",
+      "渴",
+      "飽"
+    ],
+    "hintRu": "餓 = 食 (еда) + 我 (я): «мне еды» → голоден. 渴 — жажда (с водой 氵).",
+    "en": "hungry",
+    "hintEn": "餓 = 食 (food) + 我 (I): 'I [need] food' → hungry. 渴 is thirst (with water 氵)."
+  },
+  {
+    "word": "很",
+    "pinyin": "hěn",
+    "ru": "очень",
+    "options": [
+      "很",
+      "跟",
+      "恨",
+      "眼"
+    ],
+    "hintRu": "很 с шагами 彳 слева. 跟 — с ногой 足, 恨 — с сердцем 忄, 眼 — с глазом 目.",
+    "en": "very",
+    "hintEn": "很 has steps 彳 on the left. 跟 has foot 足, 恨 has heart 忄, 眼 has eye 目."
+  },
+  {
+    "word": "明",
+    "pinyin": "míng",
+    "ru": "светлый; завтра(шний)",
+    "options": [
+      "明",
+      "朋",
+      "期",
+      "早"
+    ],
+    "hintRu": "明 = солнце 日 + луна 月 → свет. 朋 — две луны рядом (друг).",
+    "en": "bright; tomorrow",
+    "hintEn": "明 = sun 日 + moon 月 → bright. 朋 — two moons side by side (friend)."
+  },
+  {
+    "word": "大",
+    "pinyin": "dà",
+    "ru": "большой",
+    "options": [
+      "大",
+      "太",
+      "天",
+      "夫"
+    ],
+    "hintRu": "大 — человек с раскинутыми руками. 太 = 大 + точка, 天 = 大 + линия сверху.",
+    "en": "big",
+    "hintEn": "大 — a person with arms spread wide. 太 = 大 + a dot, 天 = 大 + a line on top."
+  },
+  {
+    "word": "人",
+    "pinyin": "rén",
+    "ru": "человек",
+    "options": [
+      "人",
+      "入",
+      "八",
+      "个"
+    ],
+    "hintRu": "人 — идущий человек. 入 — «входить» (ножка в другую сторону).",
+    "en": "person",
+    "hintEn": "人 — a walking person. 入 — 'enter' (the leg points the other way)."
+  },
+  {
+    "word": "王",
+    "pinyin": "wáng",
+    "ru": "король; фамилия Ван",
+    "options": [
+      "王",
+      "玉",
+      "主",
+      "五"
+    ],
+    "hintRu": "王 — три линии (небо-земля-человек). 玉 = 王 + точка (нефрит).",
+    "en": "king; Wang (surname)",
+    "hintEn": "王 — three lines (heaven-earth-person). 玉 = 王 + a dot (jade)."
+  },
+  {
+    "word": "口",
+    "pinyin": "kǒu",
+    "ru": "рот",
+    "options": [
+      "口",
+      "日",
+      "目",
+      "田"
+    ],
+    "hintRu": "口 — маленький рот. 日 — солнце (с чертой), 目 — глаз (две черты), 田 — поле.",
+    "en": "mouth",
+    "hintEn": "口 — a small mouth. 日 — sun (with a line), 目 — eye (two lines), 田 — field."
+  },
+  {
+    "word": "上",
+    "pinyin": "shàng",
+    "ru": "верх; на",
+    "options": [
+      "上",
+      "下",
+      "卡",
+      "止"
+    ],
+    "hintRu": "上 — короткая черта НАД линией. 下 — ПОД линией. 卡 — и то и другое.",
+    "en": "up; on",
+    "hintEn": "上 — a short stroke ABOVE the line. 下 — BELOW the line. 卡 — both."
+  },
+  {
+    "word": "中",
+    "pinyin": "zhōng",
+    "ru": "середина; Китай",
+    "options": [
+      "中",
+      "申",
+      "甲",
+      "由"
+    ],
+    "hintRu": "中 — линия ровно посередине. 申、甲、由 — «колючки» вверх/вниз по-разному.",
+    "en": "middle; China",
+    "hintEn": "中 — a line right through the middle. 申、甲、由 — spikes in different places."
+  },
+  {
+    "word": "好",
+    "pinyin": "hǎo",
+    "ru": "хороший",
+    "options": [
+      "好",
+      "媽",
+      "姐",
+      "如"
+    ],
+    "hintRu": "好 = женщина 女 + ребёнок 子 → хорошо! У 媽 справа 馬, у 姐 — 且.",
+    "en": "good",
+    "hintEn": "好 = woman 女 + child 子 → good! 媽 has 馬 on the right, 姐 has 且."
+  },
+  {
+    "word": "學",
+    "pinyin": "xué",
+    "ru": "учиться",
+    "options": [
+      "學",
+      "覺",
+      "校",
+      "教"
+    ],
+    "hintRu": "學 — «дети под крышей учатся». 覺 — спать/чувствовать (睡覺).",
+    "en": "study",
+    "hintEn": "學 — 'children study under a roof'. 覺 — sleep/feel (睡覺)."
+  },
+  {
+    "word": "語",
+    "pinyin": "yǔ",
+    "ru": "язык, речь",
+    "options": [
+      "語",
+      "話",
+      "說",
+      "請"
+    ],
+    "hintRu": "Все с речью 言 слева. 語 = 言 + 吾, 話 = 言 + 舌 (язык-орган), 說 = 言 + 兌.",
+    "en": "language",
+    "hintEn": "All have speech 言 on the left. 語 = 言 + 吾, 話 = 言 + 舌 (tongue), 說 = 言 + 兌."
+  },
+  {
+    "word": "請",
+    "pinyin": "qǐng",
+    "ru": "просить; пожалуйста",
+    "options": [
+      "請",
+      "語",
+      "謝",
+      "誰"
+    ],
+    "hintRu": "請 = 言 + 青. 謝 = 言 + 射 (спасибо), 誰 = 言 + 隹 (кто).",
+    "en": "ask; please",
+    "hintEn": "請 = 言 + 青. 謝 = 言 + 射 (thanks), 誰 = 言 + 隹 (who)."
+  },
+  {
+    "word": "茶",
+    "pinyin": "chá",
+    "ru": "чай",
+    "options": [
+      "茶",
+      "菜",
+      "花",
+      "草"
+    ],
+    "hintRu": "Все с травой 艹 сверху. 茶 = 艹 + 人 + 木 (чай с дерева).",
+    "en": "tea",
+    "hintEn": "All have grass 艹 on top. 茶 = 艹 + 人 + 木 (tea from a tree)."
+  },
+  {
+    "word": "家",
+    "pinyin": "jiā",
+    "ru": "дом, семья",
+    "options": [
+      "家",
+      "安",
+      "字",
+      "學"
+    ],
+    "hintRu": "Все под крышей 宀. 家 = крыша + свинья 豕 (домашнее животное).",
+    "en": "home, family",
+    "hintEn": "All under the roof 宀. 家 = roof + pig 豕 (a domestic animal)."
+  },
+  {
+    "word": "問",
+    "pinyin": "wèn",
+    "ru": "спрашивать",
+    "options": [
+      "問",
+      "間",
+      "聞",
+      "門"
+    ],
+    "hintRu": "Все в воротах 門. 問 = 門 + рот 口, 間 = 門 + солнце 日, 聞 = 門 + ухо 耳.",
+    "en": "ask",
+    "hintEn": "All inside the gate 門. 問 = 門 + mouth 口, 間 = 門 + sun 日, 聞 = 門 + ear 耳."
+  },
+  {
+    "word": "們",
+    "pinyin": "men",
+    "ru": "суффикс множественного числа",
+    "options": [
+      "們",
+      "門",
+      "問",
+      "閉"
+    ],
+    "hintRu": "們 = человек 亻+ ворота 門 (даёт звук «мэнь»).",
+    "en": "plural suffix",
+    "hintEn": "們 = person 亻+ gate 門 (gives the sound 'men')."
+  },
+  {
+    "word": "這",
+    "pinyin": "zhè",
+    "ru": "этот",
+    "options": [
+      "這",
+      "那",
+      "哪",
+      "都"
+    ],
+    "hintRu": "這 — с дорожкой 辶 (этот — вот он, рядом). 哪 — вопрос «который» (с 口).",
+    "en": "this",
+    "hintEn": "這 — with the movement path 辶 (this one — right here). 哪 — question 'which' (with 口)."
+  },
+  {
+    "word": "的",
+    "pinyin": "de",
+    "ru": "притяжательная частица",
+    "options": [
+      "的",
+      "得",
+      "地",
+      "目"
+    ],
+    "hintRu": "的 = 白 + 勺. 得 — с 彳, 地 — с землёй 土. Все читаются по-разному, но пишутся похоже.",
+    "en": "possessive particle",
+    "hintEn": "的 = 白 + 勺. 得 — with 彳, 地 — with earth 土. They look alike but read differently."
+  },
+  {
+    "word": "也",
+    "pinyin": "yě",
+    "ru": "тоже",
+    "options": [
+      "也",
+      "他",
+      "她",
+      "地"
+    ],
+    "hintRu": "也 — просто «тоже». Добавляем 亻 → 他 (он), 女 → 她 (она), 土 → 地 (земля).",
+    "en": "also",
+    "hintEn": "也 — simply 'also'. Add 亻 → 他 (he), 女 → 她 (she), 土 → 地 (earth)."
+  },
+  {
+    "word": "年",
+    "pinyin": "nián",
+    "ru": "год",
+    "options": [
+      "年",
+      "牛",
+      "午",
+      "千"
+    ],
+    "hintRu": "年 и 牛 похожи: у 牛 рожки торчат вверх, у 年 черта слева внизу.",
+    "en": "year",
+    "hintEn": "年 and 牛 look alike: 牛 has horns sticking up, 年 has a stroke down-left."
+  },
+  {
+    "word": "早",
+    "pinyin": "zǎo",
+    "ru": "рано, утро",
+    "options": [
+      "早",
+      "草",
+      "章",
+      "十"
+    ],
+    "hintRu": "早 = солнце 日 + десять 十 (солнце встало — утро). 草 — с травой 艹 (трава).",
+    "en": "early, morning",
+    "hintEn": "早 = sun 日 + ten 十 (the sun has risen — morning). 草 — with grass 艹 (grass)."
+  },
+  {
+    "word": "電",
+    "pinyin": "diàn",
+    "ru": "электричество",
+    "options": [
+      "電",
+      "雷",
+      "雪",
+      "雨"
+    ],
+    "hintRu": "Все с дождём 雨 сверху. 電 — молния, 雷 — гром (поле 田), 雪 — снег.",
+    "en": "electricity",
+    "hintEn": "All have rain 雨 on top. 電 — lightning, 雷 — thunder (field 田), 雪 — snow."
+  },
+  {
+    "word": "水",
+    "pinyin": "shuǐ",
+    "ru": "вода",
+    "options": [
+      "水",
+      "冰",
+      "永",
+      "求"
+    ],
+    "hintRu": "水 — поток воды. 冰 = 水 + лёд 冫 (две капли слева).",
+    "en": "water",
+    "hintEn": "水 — a stream of water. 冰 = 水 + ice 冫 (two drops on the left)."
+  },
+  {
+    "word": "木",
+    "pinyin": "mù",
+    "ru": "дерево",
+    "options": [
+      "木",
+      "本",
+      "未",
+      "末"
+    ],
+    "hintRu": "木 — дерево с корнями. 本 = дерево + черта у корня (корень/основа). 未 и 末 — разные положения черт.",
+    "en": "tree",
+    "hintEn": "木 — a tree with roots. 本 = tree + a stroke at the root (root/basis). 未 and 末 differ in stroke position."
+  },
+  {
+    "word": "月",
+    "pinyin": "yuè",
+    "ru": "луна, месяц",
+    "options": [
+      "月",
+      "用",
+      "朋",
+      "明"
+    ],
+    "hintRu": "月 — луна. 用 — «использовать» (с чертой внутри). 朋 — две луны (друг).",
+    "en": "moon, month",
+    "hintEn": "月 — the moon. 用 — 'use' (with a stroke inside). 朋 — two moons (friend)."
+  },
+  {
+    "word": "看",
+    "pinyin": "kàn",
+    "ru": "смотреть, читать",
+    "options": [
+      "看",
+      "手",
+      "目",
+      "睡"
+    ],
+    "hintRu": "看 = рука 手 над глазом 目: смотрим, прикрывая глаза рукой.",
+    "en": "look, read",
+    "hintEn": "看 = hand 手 over eye 目: we look, shading our eyes with a hand."
+  },
+  {
+    "word": "睡",
+    "pinyin": "shuì",
+    "ru": "спать",
+    "options": [
+      "睡",
+      "眼",
+      "睛",
+      "看"
+    ],
+    "hintRu": "睡 = глаз 目 + 垂 (поникший): глаза закрываются — спим.",
+    "en": "sleep",
+    "hintEn": "睡 = eye 目 + 垂 (drooping): the eyes droop — we sleep."
+  },
+  {
+    "word": "錢",
+    "pinyin": "qián",
+    "ru": "деньги",
+    "options": [
+      "錢",
+      "線",
+      "洗",
+      "先"
+    ],
+    "hintRu": "錢 = металл 金 + 戔 (звук «цзянь»). Металлические деньги!",
+    "en": "money",
+    "hintEn": "錢 = metal 金 + 戔 (sound 'jian'). Metal money!"
+  },
+  {
+    "word": "塊",
+    "pinyin": "kuài",
+    "ru": "юань; кусок",
+    "options": [
+      "塊",
+      "快",
+      "筷",
+      "決"
+    ],
+    "hintRu": "塊 = земля 土 + 夬. 快 — с сердцем 忄 (быстрый/рад), 筷 — с бамбуком ⺮ (палочки).",
+    "en": "yuan; piece",
+    "hintEn": "塊 = earth 土 + 夬. 快 — with heart 忄 (fast/glad), 筷 — with bamboo ⺮ (chopsticks)."
+  },
+  {
+    "word": "瓶",
+    "pinyin": "píng",
+    "ru": "бутылка",
+    "options": [
+      "瓶",
+      "拼",
+      "並",
+      "屏"
+    ],
+    "hintRu": "瓶 = 并 + 瓦 (черепок/сосуд). Бутылка из «черепка».",
+    "en": "bottle",
+    "hintEn": "瓶 = 并 + 瓦 (shard/vessel). A bottle made of 'clay'."
+  },
+  {
+    "word": "還",
+    "pinyin": "hái",
+    "ru": "ещё",
+    "options": [
+      "還",
+      "環",
+      "壞",
+      "遠"
+    ],
+    "hintRu": "還 = 辶 (движение) + 瞏. Все четыре похожи — смотрите на левую часть.",
+    "en": "also, still",
+    "hintEn": "還 = 辶 (movement) + 瞏. All four look alike — watch the left part."
+  },
+  {
+    "word": "晚",
+    "pinyin": "wǎn",
+    "ru": "вечер",
+    "options": [
+      "晚",
+      "碗",
+      "免",
+      "兔"
+    ],
+    "hintRu": "晚 = солнце 日 + 免: солнце «освобождается» — вечер.",
+    "en": "evening",
+    "hintEn": "晚 = sun 日 + 免: the sun 'is released' — evening."
+  },
+  {
+    "word": "瓜",
+    "pinyin": "guā",
+    "ru": "дыня, арбуз",
+    "options": [
+      "瓜",
+      "爪",
+      "果",
+      "田"
+    ],
+    "hintRu": "瓜 — лоза с плодом. 爪 — когти (лапа). 果 — плод на дереве (田 над 木).",
+    "en": "melon",
+    "hintEn": "瓜 — a vine with a fruit. 爪 — claws (a paw). 果 — fruit on a tree (田 over 木)."
+  },
+  {
+    "word": "果",
+    "pinyin": "guǒ",
+    "ru": "плод",
+    "options": [
+      "果",
+      "田",
+      "由",
+      "申"
+    ],
+    "hintRu": "果 = поле 田 над деревом 木 → плод. Самостоятельные 田、由、申 — про поле и ростки.",
+    "en": "fruit",
+    "hintEn": "果 = field 田 over tree 木 → fruit. 田、由、申 — about fields and sprouts."
+  },
+  {
+    "word": "奶",
+    "pinyin": "nǎi",
+    "ru": "молоко; бабушка",
+    "options": [
+      "奶",
+      "媽",
+      "姐",
+      "她"
+    ],
+    "hintRu": "奶 = женщина 女 + 乃 (звук «най»). Молоко — от женщины.",
+    "en": "milk; grandma",
+    "hintEn": "奶 = woman 女 + 乃 (sound 'nai'). Milk — from a woman."
+  },
+  {
+    "word": "米",
+    "pinyin": "mǐ",
+    "ru": "рис",
+    "options": [
+      "米",
+      "木",
+      "來",
+      "水"
+    ],
+    "hintRu": "米 — зёрна, рассыпанные крестом. 木 — дерево (одно стволовое).",
+    "en": "rice",
+    "hintEn": "米 — grains scattered in a cross. 木 — a tree (one trunk)."
+  },
+  {
+    "word": "左",
+    "pinyin": "zuǒ",
+    "ru": "лево",
+    "options": [
+      "左",
+      "右",
+      "在",
+      "有"
+    ],
+    "hintRu": "左 = рука ナ + 工 (работа). 右 = рука + рот 口 (еда правой рукой!).",
+    "en": "left",
+    "hintEn": "左 = hand ナ + 工 (work). 右 = hand + mouth 口 (eating with the right hand!)."
+  },
+  {
+    "word": "北",
+    "pinyin": "běi",
+    "ru": "север",
+    "options": [
+      "北",
+      "比",
+      "背",
+      "死"
+    ],
+    "hintRu": "北 — две спины спиной друг к другу (спина = 背). Север — «спиной к холоду».",
+    "en": "north",
+    "hintEn": "北 — two backs back-to-back (back = 背). North — 'back to the cold'."
+  },
+  {
+    "word": "半",
+    "pinyin": "bàn",
+    "ru": "половина",
+    "options": [
+      "半",
+      "牛",
+      "年",
+      "伴"
+    ],
+    "hintRu": "半 = разделённая пополам (точки-черта сверху). 牛 — бык с рожками.",
+    "en": "half",
+    "hintEn": "半 — split in two (dots and a stroke on top). 牛 — an ox with horns."
+  }
+]

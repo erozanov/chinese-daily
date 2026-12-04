@@ -1,0 +1,362 @@
+[
+  {
+    "answer": "蘋果",
+    "hints": [
+      "它是水果。",
+      "它是紅色的。",
+      "它是圓的，很好吃。"
+    ],
+    "hintsRu": [
+      "Это фрукт.",
+      "Оно красное.",
+      "Оно круглое и очень вкусное."
+    ],
+    "choices": [
+      "蘋果",
+      "香蕉",
+      "西瓜",
+      "葡萄"
+    ],
+    "hintsEn": [
+      "It's a fruit.",
+      "It's red.",
+      "It's round and very tasty."
+    ]
+  },
+  {
+    "answer": "香蕉",
+    "hints": [
+      "它是水果。",
+      "它是黃色的。",
+      "它是長的，猴子很喜歡。"
+    ],
+    "hintsRu": [
+      "Это фрукт.",
+      "Он жёлтый.",
+      "Он длинный, обезьяны его очень любят."
+    ],
+    "choices": [
+      "香蕉",
+      "蘋果",
+      "梨",
+      "草莓"
+    ],
+    "hintsEn": [
+      "It's a fruit.",
+      "It's yellow.",
+      "It's long, monkeys love it."
+    ]
+  },
+  {
+    "answer": "西瓜",
+    "hints": [
+      "它是水果。",
+      "它很大，是綠色的。",
+      "裡面是紅色的，很多水。"
+    ],
+    "hintsRu": [
+      "Это фрукт.",
+      "Он большой и зелёный.",
+      "Внутри красный, много сока."
+    ],
+    "choices": [
+      "西瓜",
+      "蘋果",
+      "橙子",
+      "葡萄"
+    ],
+    "hintsEn": [
+      "It's a fruit.",
+      "It's big and green.",
+      "Inside it's red, very juicy."
+    ]
+  },
+  {
+    "answer": "牛奶",
+    "hints": [
+      "它是白色的。",
+      "我們早上喝它。",
+      "它是從牛來的。"
+    ],
+    "hintsRu": [
+      "Оно белое.",
+      "Мы пьём его по утрам.",
+      "Оно от коровы."
+    ],
+    "choices": [
+      "牛奶",
+      "咖啡",
+      "礦泉水",
+      "果汁"
+    ],
+    "hintsEn": [
+      "It's white.",
+      "We drink it in the morning.",
+      "It comes from a cow."
+    ]
+  },
+  {
+    "answer": "咖啡",
+    "hints": [
+      "它是熱的。",
+      "它是黑色的。",
+      "早上我們喝它，不睡覺。"
+    ],
+    "hintsRu": [
+      "Он горячий.",
+      "Он чёрный.",
+      "Утром мы его пьём, чтобы не спать."
+    ],
+    "choices": [
+      "咖啡",
+      "牛奶",
+      "茶",
+      "礦泉水"
+    ],
+    "hintsEn": [
+      "It's hot.",
+      "It's black.",
+      "We drink it in the morning to stay awake."
+    ]
+  },
+  {
+    "answer": "麵包",
+    "hints": [
+      "它是吃的。",
+      "我們早上吃它。",
+      "它是從店裡買的，一個六塊錢。"
+    ],
+    "hintsRu": [
+      "Это еда.",
+      "Мы едим его по утрам.",
+      "Его покупают в магазине, один — шесть юаней."
+    ],
+    "choices": [
+      "麵包",
+      "餅乾",
+      "西瓜",
+      "牛奶"
+    ],
+    "hintsEn": [
+      "It's food.",
+      "We eat it in the morning.",
+      "It's bought in a shop, one costs six yuan."
+    ]
+  },
+  {
+    "answer": "礦泉水",
+    "hints": [
+      "它是喝的。",
+      "它是透明的。",
+      "我們買兩瓶。"
+    ],
+    "hintsRu": [
+      "Это питьё.",
+      "Она прозрачная.",
+      "Мы покупаем две бутылки."
+    ],
+    "choices": [
+      "礦泉水",
+      "牛奶",
+      "咖啡",
+      "果汁"
+    ],
+    "hintsEn": [
+      "It's a drink.",
+      "It's transparent.",
+      "We buy two bottles."
+    ]
+  },
+  {
+    "answer": "老師",
+    "hints": [
+      "他是一個人。",
+      "他在學校工作。",
+      "他教我們中文。"
+    ],
+    "hintsRu": [
+      "Это человек.",
+      "Он работает в школе.",
+      "Он учит нас китайскому."
+    ],
+    "choices": [
+      "老師",
+      "學生",
+      "朋友",
+      "醫生"
+    ],
+    "hintsEn": [
+      "It's a person.",
+      "They work at a school.",
+      "They teach us Chinese."
+    ]
+  },
+  {
+    "answer": "學生",
+    "hints": [
+      "他是一個人。",
+      "他每天在學校。",
+      "他學習中文。"
+    ],
+    "hintsRu": [
+      "Это человек.",
+      "Он каждый день в школе.",
+      "Он учит китайский."
+    ],
+    "choices": [
+      "學生",
+      "老師",
+      "醫生",
+      "朋友"
+    ],
+    "hintsEn": [
+      "It's a person.",
+      "They are at school every day.",
+      "They study Chinese."
+    ]
+  },
+  {
+    "answer": "電話",
+    "hints": [
+      "它是一個東西。",
+      "我們用它說話。",
+      "它的號碼有十一個數字。"
+    ],
+    "hintsRu": [
+      "Это предмет.",
+      "Мы говорим по нему.",
+      "Его номер — одиннадцать цифр."
+    ],
+    "choices": [
+      "電話",
+      "電視",
+      "電腦",
+      "書"
+    ],
+    "hintsEn": [
+      "It's an object.",
+      "We talk on it.",
+      "Its number has eleven digits."
+    ]
+  },
+  {
+    "answer": "生日",
+    "hints": [
+      "它是一年一次。",
+      "這一天我們吃蛋糕。",
+      "我的生日是九月六號。"
+    ],
+    "hintsRu": [
+      "Он бывает раз в год.",
+      "В этот день мы едим торт.",
+      "Мой — 6 сентября."
+    ],
+    "choices": [
+      "生日",
+      "週末",
+      "新年",
+      "節日"
+    ],
+    "hintsEn": [
+      "It happens once a year.",
+      "On this day we eat cake.",
+      "Mine is September 6th."
+    ]
+  },
+  {
+    "answer": "週末",
+    "hints": [
+      "它是兩天。",
+      "我們不上班，不上課。",
+      "它是星期六和星期日。"
+    ],
+    "hintsRu": [
+      "Это два дня.",
+      "Мы не работаем и не учимся.",
+      "Это суббота и воскресенье."
+    ],
+    "choices": [
+      "週末",
+      "星期一",
+      "生日",
+      "假期"
+    ],
+    "hintsEn": [
+      "It's two days.",
+      "We don't work or study.",
+      "It's Saturday and Sunday."
+    ]
+  },
+  {
+    "answer": "早上",
+    "hints": [
+      "它是一天的時候。",
+      "我們在這個時候起床。",
+      "太陽出來了。"
+    ],
+    "hintsRu": [
+      "Это время суток.",
+      "В это время мы встаём.",
+      "Солнце встаёт."
+    ],
+    "choices": [
+      "早上",
+      "晚上",
+      "中午",
+      "下午"
+    ],
+    "hintsEn": [
+      "It's a time of day.",
+      "We get up at this time.",
+      "The sun comes out."
+    ]
+  },
+  {
+    "answer": "看書",
+    "hints": [
+      "它是一個動作。",
+      "我們用眼睛。",
+      "我們可以學到很多東西。"
+    ],
+    "hintsRu": [
+      "Это действие.",
+      "Мы используем глаза.",
+      "Мы можем многому научиться."
+    ],
+    "choices": [
+      "看書",
+      "吃飯",
+      "睡覺",
+      "運動"
+    ],
+    "hintsEn": [
+      "It's an action.",
+      "We use our eyes.",
+      "We can learn a lot."
+    ]
+  },
+  {
+    "answer": "睡覺",
+    "hints": [
+      "它是一個動作。",
+      "我們晚上做。",
+      "我們的床很重要。"
+    ],
+    "hintsRu": [
+      "Это действие.",
+      "Мы делаем это вечером.",
+      "Наша кровать очень важна."
+    ],
+    "choices": [
+      "睡覺",
+      "起床",
+      "吃飯",
+      "看書"
+    ],
+    "hintsEn": [
+      "It's an action.",
+      "We do it in the evening.",
+      "Our bed is very important."
+    ]
+  }
+]
