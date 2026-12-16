@@ -28,9 +28,14 @@ export default function CanvasPage() {
             // corrupted snapshot — start fresh
           }
         }
+        // Whiteboard-style: the text tool is the default — click anywhere and type.
+        editor.setCurrentTool('text');
         setReady(true);
       })
-      .catch(() => setReady(true));
+      .catch(() => {
+        editor.setCurrentTool('text');
+        setReady(true);
+      });
 
     const unsub = editor.store.listen(
       () => {
@@ -84,6 +89,7 @@ export default function CanvasPage() {
             {t('canvas.title')} <span className="text-accent">{t('canvas.zh')}</span>
           </h1>
           <p className="text-[13.5px] text-umber">{t('canvas.subtitle')}</p>
+          <p className="mt-1 text-[12.5px] text-muted">{t('canvas.hint')}</p>
         </div>
         <div className="ml-auto flex items-center gap-3">
           <span className="text-[12.5px] text-muted">

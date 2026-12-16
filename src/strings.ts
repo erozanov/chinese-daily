@@ -305,6 +305,10 @@ export const STRINGS = {
     ru: 'Бесконечная доска: перетаскивайте заметки, прикрепляйте аудиоплееры, колесо мыши — масштаб. Всё сохраняется автоматически.',
   },
   'canvas.addAudio': { en: 'Add audio', ru: 'Добавить аудио' },
+  'canvas.hint': {
+    en: 'Text is the default tool — click anywhere on the board and start typing. Press V for select/move, Esc to return to text.',
+    ru: 'Текст — инструмент по умолчанию: кликните в любое место доски и печатайте. V — выбор/перемещение, Esc — вернуться к тексту.',
+  },
 } as const;
 
 export type StringKey = keyof typeof STRINGS;
