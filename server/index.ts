@@ -396,6 +396,26 @@ app.get('/api/audio/:name', (req, res) => {
   res.sendFile(file);
 });
 
+// ---------- canvas (single shared whiteboard document) ----------
+
+app.get('/api/canvas', (_req, res) => {
+  const row = db.prepare('SELECT doc_json FROM canvas_doc WHERE id = 1').get() as { doc_json: string } | undefined;
+  res.json({ doc: row ? (JSON.parse(row.doc_json) as unknown) : null });
+});
+
+app.put('/api/canvas', (req, res) => {
+  const body = req.body as { doc?: unknown };
+  if (body.doc === undefined) {
+    res.status(400).json({ error: 'doc is required.' });
+    return;
+  }
+  db.prepare(
+    `INSERT INTO canvas_doc (id, doc_json, updated_at) VALUES (1, ?, ?)
+     ON CONFLICT(id) DO UPDATE SET doc_json = excluded.doc_json, updated_at = excluded.updated_at`
+  ).run(JSON.stringify(body.doc), new Date().toISOString());
+  res.status(204).end();
+});
+
 app.listen(PORT, () => {
   console.log(`Chinese Daily API listening on http://localhost:${PORT}`);
 });

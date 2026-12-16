@@ -295,6 +295,16 @@ export const STRINGS = {
   'notes.openApp': { en: 'Open the app', ru: 'Открыть приложение' },
   'notes.readOnly': { en: 'Read-only shared note', ru: 'Открытая по ссылке заметка (только чтение)' },
   'notes.invalidShare': { en: 'This share link is invalid or corrupted.', ru: 'Ссылка повреждена или устарела.' },
+
+  // Canvas
+  'header.canvas': { en: 'Canvas 畫板', ru: 'Доска 畫板' },
+  'canvas.title': { en: 'Canvas', ru: 'Доска' },
+  'canvas.zh': { en: '畫板', ru: '畫板' },
+  'canvas.subtitle': {
+    en: 'An infinite whiteboard: drag notes anywhere, attach audio players, zoom with the mouse wheel. Everything saves automatically.',
+    ru: 'Бесконечная доска: перетаскивайте заметки, прикрепляйте аудиоплееры, колесо мыши — масштаб. Всё сохраняется автоматически.',
+  },
+  'canvas.addAudio': { en: 'Add audio', ru: 'Добавить аудио' },
 } as const;
 
 export type StringKey = keyof typeof STRINGS;

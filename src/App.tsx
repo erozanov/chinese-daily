@@ -18,6 +18,7 @@ import { lazy, Suspense } from 'react';
 
 const NotesPage = lazy(() => import('./notes/NotesPage.tsx'));
 const SharePage = lazy(() => import('./notes/SharePage.tsx'));
+const CanvasPage = lazy(() => import('./canvas/CanvasPage.tsx'));
 
 interface AppData {
   task: Task | null;
@@ -35,7 +36,7 @@ export default function App() {
   const [historyView, setHistoryView] = useState<{ task: Task; submission: Submission; items: SubmissionItem[] } | null>(null);
   const [historyLoading, setHistoryLoading] = useState(false);
   const [showPinyin, setShowPinyin] = useState(() => localStorage.getItem('show-pinyin') === '1');
-  const [view, setView] = useState<'task' | 'dictionary' | 'games' | 'notes'>('task');
+  const [view, setView] = useState<'task' | 'dictionary' | 'games' | 'notes' | 'canvas'>('task');
   const [sharePayload, setSharePayload] = useState<string | null>(() => {
     const m = window.location.hash.match(/^#share=(.+)$/);
     return m ? m[1] : null;
@@ -47,9 +48,10 @@ export default function App() {
       setSharePayload(m ? m[1] : null);
     };
     window.addEventListener('hashchange', onHash);
-    // Warm the Notes chunk at startup so its first open doesn't re-trigger
+    // Warm the Notes/Canvas chunks at startup so the first open doesn't re-trigger
     // vite dependency re-optimization (which reloads the page).
     void import('./notes/NotesPage.tsx');
+    void import('./canvas/CanvasPage.tsx');
     return () => window.removeEventListener('hashchange', onHash);
   }, []);
 
@@ -179,6 +181,10 @@ export default function App() {
               <NotesPage />
             </Suspense>
           </div>
+        ) : view === 'canvas' ? (
+          <Suspense fallback={<div className="py-24 text-center text-muted">Loading…</div>}>
+            <CanvasPage />
+          </Suspense>
         ) : (
           <>
             {!data && !error && <div className="py-24 text-center text-muted">{t('app.loading')}</div>}

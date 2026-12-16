@@ -3,8 +3,8 @@ import { useLang, useT } from '../i18n.tsx';
 interface HeaderProps {
   currentHsk: string;
   targetHsk: string;
-  view: 'task' | 'dictionary' | 'games' | 'notes';
-  onViewChange: (view: 'task' | 'dictionary' | 'games' | 'notes') => void;
+  view: 'task' | 'dictionary' | 'games' | 'notes' | 'canvas';
+  onViewChange: (view: 'task' | 'dictionary' | 'games' | 'notes' | 'canvas') => void;
   viewingHistory: boolean;
   historyTitle?: string;
   showPinyin: boolean;
@@ -33,6 +33,7 @@ export default function Header({ currentHsk, targetHsk, view, onViewChange, view
               { id: 'dictionary', label: t('header.dictionary') },
               { id: 'games', label: t('header.games') },
               { id: 'notes', label: t('header.notes') },
+              { id: 'canvas', label: t('header.canvas') },
             ] as const
           ).map((tab) => (
             <button
