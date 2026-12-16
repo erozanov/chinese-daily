@@ -20,8 +20,8 @@ const db = openDb();
 const app = express();
 app.use(express.json({ limit: '1mb' }));
 
-// Raw binary endpoint for audio uploads (larger limit, single buffer)
-app.use('/api/notes/audio', express.raw({ type: () => true, limit: '40mb' }));
+// Raw binary endpoints for media uploads (larger limit, single buffer)
+app.use(['/api/notes/audio', '/api/notes/media'], express.raw({ type: () => true, limit: '40mb' }));
 
 const CJK_RE = /[\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff]/;
 
@@ -390,6 +390,53 @@ app.get('/api/audio/:name', (req, res) => {
   const file = path.join(UPLOADS_DIR, name);
   if (!fs.existsSync(file)) {
     res.status(404).json({ error: 'Audio not found.' });
+    return;
+  }
+  res.setHeader('Cache-Control', 'public, max-age=31536000, immutable');
+  res.sendFile(file);
+});
+
+// Media uploads (images/videos/audio) keep their real type so images render as images.
+const MEDIA_DIR = path.join(DATA_DIR, 'uploads', 'media');
+fs.mkdirSync(MEDIA_DIR, { recursive: true });
+
+const MIME_EXT: Record<string, string> = {
+  'image/jpeg': '.jpg',
+  'image/png': '.png',
+  'image/webp': '.webp',
+  'image/gif': '.gif',
+  'image/avif': '.avif',
+  'image/svg+xml': '.svg',
+  'video/mp4': '.mp4',
+  'video/webm': '.webm',
+  'video/quicktime': '.mov',
+  'audio/mpeg': '.mp3',
+  'audio/mp4': '.m4a',
+  'audio/x-m4a': '.m4a',
+  'audio/wav': '.wav',
+  'audio/x-wav': '.wav',
+  'audio/ogg': '.ogg',
+  'audio/webm': '.webm',
+  'audio/aac': '.aac',
+};
+
+app.post('/api/notes/media', (req, res) => {
+  const buf = req.body as Buffer;
+  if (!Buffer.isBuffer(buf) || buf.length === 0) {
+    res.status(400).json({ error: 'Empty media upload.' });
+    return;
+  }
+  const type = String(req.headers['content-type'] ?? '').split(';')[0].trim().toLowerCase();
+  const name = `${crypto.randomUUID()}${MIME_EXT[type] ?? '.bin'}`;
+  fs.writeFileSync(path.join(MEDIA_DIR, name), buf);
+  res.status(201).json({ url: `/api/media/${name}` });
+});
+
+app.get('/api/media/:name', (req, res) => {
+  const name = path.basename(req.params.name);
+  const file = path.join(MEDIA_DIR, name);
+  if (!fs.existsSync(file)) {
+    res.status(404).json({ error: 'Media not found.' });
     return;
   }
   res.setHeader('Cache-Control', 'public, max-age=31536000, immutable');

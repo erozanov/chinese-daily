@@ -87,7 +87,7 @@ export async function uploadFile(blob: Blob): Promise<string> {
     await idbPut(key, blob);
     return `idb://${key}`;
   }
-  const res = await fetch('/api/notes/audio', { method: 'POST', body: blob });
+  const res = await fetch('/api/notes/media', { method: 'POST', body: blob });
   if (!res.ok) throw new ApiError(res.status, 'Failed to upload the file.');
   const body = (await res.json()) as { url: string };
   return body.url;
