@@ -1,6 +1,7 @@
 import { useEffect, useState, Suspense, lazy } from 'react';
 import { fetchNotes, saveNote, type NoteSummary } from './api.ts';
 import { plainTextFromBlocks } from './blocks.tsx';
+import { LESSONS, buildLessonBlocks } from './lessonTemplate.ts';
 import { useT } from '../i18n.tsx';
 
 const NoteEditor = lazy(() => import('./NoteEditor.tsx'));
@@ -19,6 +20,18 @@ export default function NotesPage() {
 
   const createNote = async () => {
     const note = await saveNote({ title: t('notes.untitled'), blocks: [{ type: 'paragraph' }], textPreview: '' });
+    setOpenId(note.id);
+  };
+
+  const createFromLesson = async (n: number) => {
+    const lesson = LESSONS.find((l) => l.n === n);
+    if (!lesson) return;
+    const blocks = buildLessonBlocks(lesson);
+    const note = await saveNote({
+      title: `第${lesson.n}課 ${lesson.title}`,
+      blocks,
+      textPreview: plainTextFromBlocks(blocks as never),
+    });
     setOpenId(note.id);
   };
 
@@ -51,6 +64,22 @@ export default function NotesPage() {
           >
             {t('notes.new')}
           </button>
+          <select
+            defaultValue=""
+            onChange={(e) => {
+              const n = Number(e.target.value);
+              if (n) void createFromLesson(n);
+              e.target.value = '';
+            }}
+            className="rounded-xl border border-line-strong bg-surface px-3.5 py-2.5 text-sm font-medium text-umber hover:bg-subtle transition-colors cursor-pointer"
+          >
+            <option value="">{t('notes.fromLesson')}</option>
+            {LESSONS.map((l) => (
+              <option key={l.n} value={l.n}>
+                {t('notes.lessonOption')} {l.n} · {l.title}
+              </option>
+            ))}
+          </select>
         </div>
       </div>
 

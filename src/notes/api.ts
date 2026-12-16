@@ -80,18 +80,20 @@ export async function deleteNote(id: string): Promise<void> {
   if (!res.ok) throw new ApiError(res.status, 'Failed to delete the note.');
 }
 
-/** Uploads an audio blob; returns a persistent URL for an audio block. */
-export async function uploadAudio(blob: Blob): Promise<string> {
+/** Uploads a media blob (audio/image/video); returns a persistent URL for a block. */
+export async function uploadFile(blob: Blob): Promise<string> {
   if (DEMO) {
     const key = `a-${Date.now()}-${Math.random().toString(36).slice(2, 8)}`;
     await idbPut(key, blob);
     return `idb://${key}`;
   }
   const res = await fetch('/api/notes/audio', { method: 'POST', body: blob });
-  if (!res.ok) throw new ApiError(res.status, 'Failed to upload audio.');
+  if (!res.ok) throw new ApiError(res.status, 'Failed to upload the file.');
   const body = (await res.json()) as { url: string };
   return body.url;
 }
+
+export const uploadAudio = uploadFile;
 
 /** Resolves an audio URL for playback (demo idb:// URLs become object URLs). */
 export async function resolveAudioUrl(url: string): Promise<string> {

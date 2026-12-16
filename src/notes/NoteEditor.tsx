@@ -3,7 +3,7 @@ import { useCreateBlockNote } from '@blocknote/react';
 import { BlockNoteView } from '@blocknote/mantine';
 import '@blocknote/core/fonts/inter.css';
 import '@blocknote/mantine/style.css';
-import { fetchNote, saveNote, deleteNote, uploadAudio, type Note } from './api.ts';
+import { fetchNote, saveNote, deleteNote, uploadFile, type Note } from './api.ts';
 import { warmSchema, plainTextFromBlocks } from './blocks.tsx';
 import { encodeShare, shareUrlFor } from './share.ts';
 import { useT } from '../i18n.tsx';
@@ -26,11 +26,16 @@ export default function NoteEditor({ noteId, onBack }: Props) {
   const [copied, setCopied] = useState<string | null>(null);
   const [error, setError] = useState<string | null>(null);
   const fileRef = useRef<HTMLInputElement>(null);
+  const imageRef = useRef<HTMLInputElement>(null);
+  const videoRef = useRef<HTMLInputElement>(null);
   const noteRef = useRef<Note | null>(null);
   noteRef.current = note;
   const saveTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
 
-  const editor = useCreateBlockNote({ schema: warmSchema });
+  const editor = useCreateBlockNote({
+    schema: warmSchema,
+    uploadFile: async (file: File) => uploadFile(file),
+  });
 
   useEffect(() => {
     fetchNote(noteId)
@@ -77,8 +82,19 @@ export default function NoteEditor({ noteId, onBack }: Props) {
     if (!file) return;
     setError(null);
     try {
-      const url = await uploadAudio(file);
+      const url = await uploadFile(file);
       insertBlock({ type: 'audio', props: { src: url, name: file.name } });
+    } catch (err) {
+      setError(err instanceof Error ? err.message : 'Upload failed.');
+    }
+  };
+
+  const handleMediaFile = async (file: File | undefined, blockType: 'image' | 'video') => {
+    if (!file) return;
+    setError(null);
+    try {
+      const url = await uploadFile(file);
+      insertBlock({ type: blockType, props: { url, name: file.name } } as object);
     } catch (err) {
       setError(err instanceof Error ? err.message : 'Upload failed.');
     }
@@ -123,6 +139,20 @@ export default function NoteEditor({ noteId, onBack }: Props) {
         <div className="ml-auto flex items-center gap-2">
           <button
             type="button"
+            onClick={() => imageRef.current?.click()}
+            className="rounded-lg border border-line-strong bg-surface px-3.5 py-1.5 text-sm text-umber hover:bg-subtle transition-colors"
+          >
+            {t('notes.addImage')}
+          </button>
+          <button
+            type="button"
+            onClick={() => videoRef.current?.click()}
+            className="rounded-lg border border-line-strong bg-surface px-3.5 py-1.5 text-sm text-umber hover:bg-subtle transition-colors"
+          >
+            {t('notes.addVideo')}
+          </button>
+          <button
+            type="button"
             onClick={() => fileRef.current?.click()}
             className="rounded-lg border border-line-strong bg-surface px-3.5 py-1.5 text-sm text-umber hover:bg-subtle transition-colors"
           >
@@ -152,6 +182,8 @@ export default function NoteEditor({ noteId, onBack }: Props) {
         </div>
       </div>
       <input ref={fileRef} type="file" accept="audio/*" className="hidden" onChange={(e) => handleAudioFile(e.target.files?.[0])} />
+      <input ref={imageRef} type="file" accept="image/*" className="hidden" onChange={(e) => { void handleMediaFile(e.target.files?.[0], 'image'); e.target.value = ''; }} />
+      <input ref={videoRef} type="file" accept="video/*" className="hidden" onChange={(e) => { void handleMediaFile(e.target.files?.[0], 'video'); e.target.value = ''; }} />
 
       <input
         value={title}

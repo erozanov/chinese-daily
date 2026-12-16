@@ -96,7 +96,7 @@ button:focus-visible {
 }
 
 /* Canvas: zoom is locked at 100% — hide the zoom control */
-.tl-zoom-menu {
+.tlui-zoom-menu {
   display: none;
 }
 
