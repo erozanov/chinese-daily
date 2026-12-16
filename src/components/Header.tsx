@@ -1,4 +1,5 @@
 import { useLang, useT } from '../i18n.tsx';
+import { DEMO } from '../notes/mode.ts';
 
 interface HeaderProps {
   currentHsk: string;
@@ -33,7 +34,8 @@ export default function Header({ currentHsk, targetHsk, view, onViewChange, view
               { id: 'dictionary', label: t('header.dictionary') },
               { id: 'games', label: t('header.games') },
               { id: 'notes', label: t('header.notes') },
-              { id: 'canvas', label: t('header.canvas') },
+              // tldraw requires a production license on public origins — canvas stays local-only
+              ...(DEMO ? [] : [{ id: 'canvas', label: t('header.canvas') } as const]),
             ] as const
           ).map((tab) => (
             <button
