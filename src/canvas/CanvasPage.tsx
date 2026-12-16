@@ -31,6 +31,12 @@ export default function CanvasPage() {
         }
         // Whiteboard-style: the text tool is the default — click anywhere and type.
         editor.setCurrentTool('text');
+        // Zoom is locked at 100% — snap any previously saved camera back to it.
+        try {
+          (editor as any).resetZoom?.();
+        } catch {
+          // ignore
+        }
         // Receive sentences sent from the listening transcript etc.
         let sentCount = 0;
         setCanvasTextHandler((text: string) => {
@@ -128,7 +134,11 @@ export default function CanvasPage() {
       {error && <div className="mb-3 rounded-xl border border-rust-border bg-rust-bg px-4 py-2.5 text-sm text-rust">{error}</div>}
 
       <div className="relative overflow-hidden rounded-2xl border border-line shadow-card" style={{ height: '72vh' }}>
-        <Tldraw shapeUtils={[AudioShapeUtil as never]} onMount={handleMount} />
+        <Tldraw
+          shapeUtils={[AudioShapeUtil as never]}
+          onMount={handleMount}
+          cameraOptions={{ zoomSteps: [1], wheelBehavior: 'pan' }}
+        />
         {!ready && (
           <div className="absolute inset-0 flex items-center justify-center bg-canvas text-muted">{t('notes.loading')}</div>
         )}

@@ -306,13 +306,13 @@ export const STRINGS = {
   'canvas.title': { en: 'Canvas', ru: 'Доска' },
   'canvas.zh': { en: '畫板', ru: '畫板' },
   'canvas.subtitle': {
-    en: 'An infinite whiteboard: drag notes anywhere, attach audio players, zoom with the mouse wheel. Everything saves automatically.',
-    ru: 'Бесконечная доска: перетаскивайте заметки, прикрепляйте аудиоплееры, колесо мыши — масштаб. Всё сохраняется автоматически.',
+    en: 'A fixed-scale whiteboard: click and type anywhere, scroll to move around, attach audio players. Zoom is locked at 100%, everything saves automatically.',
+    ru: 'Доска с фиксированным масштабом: кликайте и печатайте где угодно, прокрутка двигает вид, прикрепляйте аудиоплееры. Масштаб заблокирован на 100%, всё сохраняется автоматически.',
   },
   'canvas.addAudio': { en: 'Add audio', ru: 'Добавить аудио' },
   'canvas.hint': {
-    en: 'Text is the default tool — click anywhere on the board and start typing. Press V for select/move, Esc to return to text.',
-    ru: 'Текст — инструмент по умолчанию: кликните в любое место доски и печатайте. V — выбор/перемещение, Esc — вернуться к тексту.',
+    en: 'Text is the default tool — click anywhere on the board and start typing. Press V for select/move, Esc to return to text. The mouse wheel moves the view.',
+    ru: 'Текст — инструмент по умолчанию: кликните в любое место доски и печатайте. V — выбор/перемещение, Esc — вернуться к тексту. Колесо мыши двигает вид.',
   },
 } as const;
 

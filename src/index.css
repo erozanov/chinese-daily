@@ -95,6 +95,11 @@ button:focus-visible {
   caret-color: var(--color-accent);
 }
 
+/* Canvas: zoom is locked at 100% — hide the zoom control */
+.tl-zoom-menu {
+  display: none;
+}
+
 /* Ruby pinyin annotations — hidden until the 拼音 toggle is on */
 ruby.ruby-zh rt.pinyin-rt {
   display: none;
