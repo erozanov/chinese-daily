@@ -4,6 +4,7 @@ import 'tldraw/tldraw.css';
 import { AudioShapeUtil } from './AudioShape.tsx';
 import { loadCanvasDoc, saveCanvasDoc } from './api.ts';
 import { setCanvasTextHandler } from './bus.ts';
+import PagePanel from './PagePanel.tsx';
 import { uploadAudio } from '../notes/api.ts';
 import { useT } from '../i18n.tsx';
 
@@ -12,6 +13,7 @@ import { useT } from '../i18n.tsx';
 export default function CanvasPage() {
   const t = useT();
   const editorRef = useRef<Editor | null>(null);
+  const [editor, setEditor] = useState<Editor | null>(null);
   const fileRef = useRef<HTMLInputElement>(null);
   const [saveState, setSaveState] = useState<'idle' | 'saving' | 'saved'>('idle');
   const [error, setError] = useState<string | null>(null);
@@ -20,6 +22,7 @@ export default function CanvasPage() {
 
   const handleMount = (editor: Editor) => {
     editorRef.current = editor;
+    setEditor(editor);
     loadCanvasDoc()
       .then((doc) => {
         if (doc) {
@@ -61,22 +64,27 @@ export default function CanvasPage() {
         setReady(true);
       });
 
-    const unsub = editor.store.listen(
-      () => {
-        if (saveTimer.current) clearTimeout(saveTimer.current);
-        saveTimer.current = setTimeout(() => {
-          setSaveState('saving');
-          saveCanvasDoc(editor.getSnapshot() as unknown)
-            .then(() => {
-              setSaveState('saved');
-              setTimeout(() => setSaveState('idle'), 1500);
-            })
-            .catch(() => setSaveState('idle'));
-        }, 800);
-      },
-      { source: 'user', scope: 'document' }
-    );
-    (editor as any).__canvasUnsub = unsub;
+    const scheduleSave = () => {
+      if (saveTimer.current) clearTimeout(saveTimer.current);
+      saveTimer.current = setTimeout(() => {
+        setSaveState('saving');
+        saveCanvasDoc(editor.getSnapshot() as unknown)
+          .then(() => {
+            setSaveState('saved');
+            setTimeout(() => setSaveState('idle'), 1500);
+          })
+          .catch(() => setSaveState('idle'));
+      }, 800);
+    };
+
+    // Document changes: shapes, pages, etc.
+    const unsub = editor.store.listen(scheduleSave, { source: 'user', scope: 'document' });
+    // Session changes: current page, camera — so a page switch survives reload.
+    const unsubSession = editor.store.listen(scheduleSave, { source: 'user', scope: 'session' });
+    (editor as any).__canvasUnsub = () => {
+      unsub();
+      unsubSession();
+    };
   };
 
   useEffect(() => {
@@ -133,15 +141,18 @@ export default function CanvasPage() {
 
       {error && <div className="mb-3 rounded-xl border border-rust-border bg-rust-bg px-4 py-2.5 text-sm text-rust">{error}</div>}
 
-      <div className="relative overflow-hidden rounded-2xl border border-line shadow-card" style={{ height: '72vh' }}>
-        <Tldraw
-          shapeUtils={[AudioShapeUtil as never]}
-          onMount={handleMount}
-          cameraOptions={{ zoomSteps: [1], wheelBehavior: 'pan' }}
-        />
-        {!ready && (
-          <div className="absolute inset-0 flex items-center justify-center bg-canvas text-muted">{t('notes.loading')}</div>
-        )}
+      <div className="flex gap-3" style={{ height: '72vh' }}>
+        {editor && <PagePanel editor={editor} />}
+        <div className="relative min-w-0 flex-1 overflow-hidden rounded-2xl border border-line shadow-card">
+          <Tldraw
+            shapeUtils={[AudioShapeUtil as never]}
+            onMount={handleMount}
+            cameraOptions={{ zoomSteps: [1], wheelBehavior: 'pan' }}
+          />
+          {!ready && (
+            <div className="absolute inset-0 flex items-center justify-center bg-canvas text-muted">{t('notes.loading')}</div>
+          )}
+        </div>
       </div>
     </div>
   );

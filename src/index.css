@@ -95,9 +95,14 @@ button:focus-visible {
   caret-color: var(--color-accent);
 }
 
-/* Canvas: zoom is locked at 100% — hide the zoom control */
-.tlui-zoom-menu {
-  display: none;
+/* Canvas: zoom is locked at 100% — hide the zoom control.
+   The pages sidebar (PagePanel) replaces tldraw's own menu + page dropdown.
+   !important: tldraw.css loads after index.css (lazy chunk) and wins otherwise. */
+.tlui-zoom-menu,
+.tlui-zoom-menu__button,
+.tlui-navigation-panel,
+.tlui-layout__top__left {
+  display: none !important;
 }
 
 /* Ruby pinyin annotations — hidden until the 拼音 toggle is on */

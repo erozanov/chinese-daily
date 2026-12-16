@@ -314,6 +314,8 @@ export const STRINGS = {
     ru: 'Доска с фиксированным масштабом: кликайте и печатайте где угодно, прокрутка двигает вид, прикрепляйте аудиоплееры. Масштаб заблокирован на 100%, всё сохраняется автоматически.',
   },
   'canvas.addAudio': { en: 'Add audio', ru: 'Добавить аудио' },
+  'canvas.pages': { en: 'Pages', ru: 'Страницы' },
+  'canvas.addPage': { en: '+ Add page', ru: '+ Добавить страницу' },
   'canvas.hint': {
     en: 'Text is the default tool — click anywhere on the board and start typing. Press V for select/move, Esc to return to text. The mouse wheel moves the view.',
     ru: 'Текст — инструмент по умолчанию: кликните в любое место доски и печатайте. V — выбор/перемещение, Esc — вернуться к тексту. Колесо мыши двигает вид.',
