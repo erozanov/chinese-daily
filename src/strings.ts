@@ -95,6 +95,11 @@ export const STRINGS = {
     ru: 'Нажмите на предложение, чтобы послушать его ещё раз (медленно) — можно много раз подряд.',
   },
   'transcript.listenSentence': { en: 'Listen to this sentence', ru: 'Послушать предложение' },
+  'transcript.sendToCanvas': { en: 'Send to the canvas 畫板', ru: 'Отправить на доску 畫板' },
+  'transcript.sendToCanvasHint': {
+    en: 'hover a sentence → the corner button sends it to the Canvas',
+    ru: 'наведите на предложение → кнопка в углу отправит его на Доску',
+  },
   'keyphrases.title': { en: 'Listen first · 先聽一聽', ru: 'Сначала послушайте · 先聽一聽' },
   'keyphrases.listen': { en: 'Listen', ru: 'Послушать' },
   'speak.title': { en: 'Repeat aloud · 跟著說', ru: 'Повторите вслух · 跟著說' },

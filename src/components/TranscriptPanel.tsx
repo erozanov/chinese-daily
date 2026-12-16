@@ -4,6 +4,8 @@ import { toPinyin } from './questions/QuestionHint.tsx';
 import { pickVoice, speakText } from '../speech.ts';
 import { splitSentences } from '../utils.ts';
 import { pick, useLang, useT } from '../i18n.tsx';
+import { DEMO } from '../notes/mode.ts';
+import { sendTextToCanvas } from '../canvas/bus.ts';
 import type { StringKey } from '../strings.ts';
 
 interface Props {
@@ -67,36 +69,55 @@ export default function TranscriptPanel({ media, locked }: Props) {
 
       {open && (
         <div className="border-t border-line px-4 py-3">
-          <p className="mb-2.5 text-[12px] text-muted">{t('transcript.note')}</p>
+          <p className="mb-2.5 text-[12px] text-muted">
+            {t('transcript.note')}
+            {!DEMO && <> · {t('transcript.sendToCanvasHint')}</>}
+          </p>
           <div className="space-y-2.5">
             {sentences.map((sentence, idx) => (
-              <button
+              <div
                 key={idx}
-                type="button"
-                onClick={() => playSentence(sentence, idx)}
-                title={t('transcript.listenSentence')}
-                className={`block w-full rounded-lg px-3 py-2 text-left transition-colors ${
+                className={`group flex w-full items-start gap-2 rounded-lg px-3 py-2 text-left transition-colors ${
                   playingIdx === idx ? 'bg-accent-soft' : 'hover:bg-surface'
                 }`}
               >
-                <span className="flex items-start gap-2">
-                  <svg
-                    width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2"
-                    strokeLinecap="round" strokeLinejoin="round"
-                    className={`mt-1.5 shrink-0 ${playingIdx === idx ? 'text-accent' : 'text-muted'}`}
-                  >
+                <button
+                  type="button"
+                  onClick={() => playSentence(sentence, idx)}
+                  title={t('transcript.listenSentence')}
+                  className="mt-1 shrink-0 text-muted hover:text-accent transition-colors"
+                >
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
                     <path d="M11 5 6 9H2v6h4l5 4z" />
                     <path d="M15.5 8.5a5 5 0 0 1 0 7" />
                     <path d="M18.6 5.4a9 9 0 0 1 0 13.2" />
                   </svg>
-                  <span>
-                    <span className="block font-display text-[1.05rem] leading-relaxed tracking-[0.02em] text-ink">
-                      {sentence}
-                    </span>
-                    <span className="pinyin block text-umber">{toPinyin(sentence)}</span>
+                </button>
+                <button
+                  type="button"
+                  onClick={() => playSentence(sentence, idx)}
+                  title={t('transcript.listenSentence')}
+                  className="min-w-0 flex-1 text-left"
+                >
+                  <span className="block font-display text-[1.05rem] leading-relaxed tracking-[0.02em] text-ink">
+                    {sentence}
                   </span>
-                </span>
-              </button>
+                  <span className="pinyin block text-umber">{toPinyin(sentence)}</span>
+                </button>
+                {!DEMO && (
+                  <button
+                    type="button"
+                    onClick={() => sendTextToCanvas(sentence)}
+                    title={t('transcript.sendToCanvas')}
+                    className="mt-1 shrink-0 rounded-md p-1 text-muted/70 transition-colors hover:bg-accent-soft hover:text-accent"
+                  >
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+                      <rect x="3" y="3" width="12" height="12" rx="2" />
+                      <path d="M9 15v3a2 2 0 0 0 2 2h7a2 2 0 0 0 2-2v-7a2 2 0 0 0-2-2h-3" />
+                    </svg>
+                  </button>
+                )}
+              </div>
             ))}
           </div>
 

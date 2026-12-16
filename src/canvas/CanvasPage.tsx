@@ -3,6 +3,7 @@ import { Tldraw, type Editor } from 'tldraw';
 import 'tldraw/tldraw.css';
 import { AudioShapeUtil } from './AudioShape.tsx';
 import { loadCanvasDoc, saveCanvasDoc } from './api.ts';
+import { setCanvasTextHandler } from './bus.ts';
 import { uploadAudio } from '../notes/api.ts';
 import { useT } from '../i18n.tsx';
 
@@ -30,6 +31,23 @@ export default function CanvasPage() {
         }
         // Whiteboard-style: the text tool is the default — click anywhere and type.
         editor.setCurrentTool('text');
+        // Receive sentences sent from the listening transcript etc.
+        let sentCount = 0;
+        setCanvasTextHandler((text: string) => {
+          const center = editor.getViewportPageBounds().center;
+          const x = center.x - 160;
+          const y = center.y - 100 + sentCount * 44;
+          sentCount += 1;
+          (editor as any).createShape({
+            type: 'text',
+            x,
+            y,
+            props: {
+              richText: { type: 'doc', content: [{ type: 'paragraph', content: [{ type: 'text', text }] }] },
+              autoSize: true,
+            },
+          });
+        });
         setReady(true);
       })
       .catch(() => {
@@ -59,6 +77,7 @@ export default function CanvasPage() {
     return () => {
       const editor = editorRef.current as any;
       editor?.__canvasUnsub?.();
+      setCanvasTextHandler(null);
     };
   }, []);
 
