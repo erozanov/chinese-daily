@@ -15,6 +15,11 @@
     "tutor:status": "tsx server/tutor-status.ts"
   },
   "dependencies": {
+    "@blocknote/core": "^0.58.0",
+    "@blocknote/mantine": "^0.58.0",
+    "@blocknote/react": "^0.58.0",
+    "@mantine/core": "^8.3.18",
+    "@mantine/hooks": "^8.3.18",
     "express": "^4.21.2",
     "hanzi-writer": "^3.7.3",
     "pinyin-pro": "^3.29.5",

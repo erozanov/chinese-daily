@@ -89,6 +89,16 @@ function createTables(db: DatabaseSync): void {
   if (!colNames.has('en')) db.exec('ALTER TABLE vocab_words ADD COLUMN en TEXT');
   if (!colNames.has('example_en')) db.exec('ALTER TABLE vocab_words ADD COLUMN example_en TEXT');
   // ru may now be empty for EN-first custom words — allow NULLs going forward (SQLite can't alter, so new rows just store empty string)
+
+  db.exec(`
+    CREATE TABLE IF NOT EXISTS notes (
+      id TEXT PRIMARY KEY,
+      title TEXT NOT NULL,
+      text_preview TEXT NOT NULL DEFAULT '',
+      doc_json TEXT NOT NULL,
+      updated_at TEXT NOT NULL
+    );
+  `);
 }
 
 function seedLevelProgress(db: DatabaseSync): void {

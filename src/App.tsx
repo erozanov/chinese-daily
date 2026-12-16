@@ -14,6 +14,10 @@ import DictionaryPage from './components/DictionaryPage.tsx';
 import GamesPage from './games/GamesPage.tsx';
 import ProgressCard from './components/ProgressCard.tsx';
 import CalendarCard from './components/CalendarCard.tsx';
+import { lazy, Suspense } from 'react';
+
+const NotesPage = lazy(() => import('./notes/NotesPage.tsx'));
+const SharePage = lazy(() => import('./notes/SharePage.tsx'));
 
 interface AppData {
   task: Task | null;
@@ -31,7 +35,23 @@ export default function App() {
   const [historyView, setHistoryView] = useState<{ task: Task; submission: Submission; items: SubmissionItem[] } | null>(null);
   const [historyLoading, setHistoryLoading] = useState(false);
   const [showPinyin, setShowPinyin] = useState(() => localStorage.getItem('show-pinyin') === '1');
-  const [view, setView] = useState<'task' | 'dictionary' | 'games'>('task');
+  const [view, setView] = useState<'task' | 'dictionary' | 'games' | 'notes'>('task');
+  const [sharePayload, setSharePayload] = useState<string | null>(() => {
+    const m = window.location.hash.match(/^#share=(.+)$/);
+    return m ? m[1] : null;
+  });
+
+  useEffect(() => {
+    const onHash = () => {
+      const m = window.location.hash.match(/^#share=(.+)$/);
+      setSharePayload(m ? m[1] : null);
+    };
+    window.addEventListener('hashchange', onHash);
+    // Warm the Notes chunk at startup so its first open doesn't re-trigger
+    // vite dependency re-optimization (which reloads the page).
+    void import('./notes/NotesPage.tsx');
+    return () => window.removeEventListener('hashchange', onHash);
+  }, []);
 
   useEffect(() => {
     document.body.classList.toggle('show-pinyin', showPinyin);
@@ -114,6 +134,18 @@ export default function App() {
   const activeSubmission = viewingHistory ? historyView.submission : data?.submission ?? null;
   const activeItems = viewingHistory ? historyView.items : data?.items ?? [];
 
+  if (sharePayload) {
+    return (
+      <Suspense
+        fallback={
+          <div className="flex min-h-screen items-center justify-center bg-canvas text-muted">Loading…</div>
+        }
+      >
+        <SharePage payload={sharePayload} />
+      </Suspense>
+    );
+  }
+
   return (
     <div className="min-h-screen bg-canvas">
       <Header
@@ -140,6 +172,12 @@ export default function App() {
         ) : view === 'games' ? (
           <div className="mx-auto max-w-3xl">
             <GamesPage />
+          </div>
+        ) : view === 'notes' ? (
+          <div className="mx-auto max-w-3xl">
+            <Suspense fallback={<div className="py-24 text-center text-muted">Loading…</div>}>
+              <NotesPage />
+            </Suspense>
           </div>
         ) : (
           <>

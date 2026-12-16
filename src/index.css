@@ -83,6 +83,18 @@ button:focus-visible {
   outline-offset: 1px;
 }
 
+/* BlockNote warm-editor overrides */
+.bn-warm .bn-editor {
+  background: transparent;
+  font-family: var(--font-sans);
+}
+.bn-warm .bn-editor .ProseMirror {
+  color: var(--color-ink);
+}
+.bn-warm [data-node-type] {
+  caret-color: var(--color-accent);
+}
+
 /* Ruby pinyin annotations — hidden until the 拼音 toggle is on */
 ruby.ruby-zh rt.pinyin-rt {
   display: none;

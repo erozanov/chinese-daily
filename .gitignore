@@ -5,3 +5,4 @@ dist/
 data/chinese.db
 data/chinese.db-shm
 data/chinese.db-wal
+data/uploads/

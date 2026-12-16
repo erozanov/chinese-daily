@@ -20,6 +20,9 @@ const db = openDb();
 const app = express();
 app.use(express.json({ limit: '1mb' }));
 
+// Raw binary endpoint for audio uploads (larger limit, single buffer)
+app.use('/api/notes/audio', express.raw({ type: () => true, limit: '40mb' }));
+
 const CJK_RE = /[\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff]/;
 
 interface WordRow {
@@ -122,6 +125,7 @@ const GAME_NAMES: Record<string, { en: string; ru: string }> = {
 
 /** Records a finished game session; strong sessions gently raise the vocabulary sub-skill. */
 app.post('/api/games/result', (req, res) => {
+
   const body = req.body as { game?: string; correct?: number; total?: number; lang?: string };
   const game = typeof body.game === 'string' ? body.game : '';
   const lang = body.lang === 'ru' ? 'ru' : 'en';
@@ -286,6 +290,110 @@ app.post('/api/tasks/:id/submit', (req, res) => {
     items,
     calendarMarks: getCalendarMarks(db),
   });
+});
+
+// ---------- notes ----------
+
+import fs from 'node:fs';
+import path from 'node:path';
+import crypto from 'node:crypto';
+import { DATA_DIR } from './db.ts';
+
+const UPLOADS_DIR = path.join(DATA_DIR, 'uploads', 'audio');
+fs.mkdirSync(UPLOADS_DIR, { recursive: true });
+
+interface NoteRow {
+  id: string;
+  title: string;
+  text_preview: string;
+  doc_json: string;
+  updated_at: string;
+}
+
+function rowToNote(r: NoteRow): { id: string; title: string; textPreview: string; blocks: unknown[]; updatedAt: string } {
+  return {
+    id: r.id,
+    title: r.title,
+    textPreview: r.text_preview,
+    blocks: JSON.parse(r.doc_json) as unknown[],
+    updatedAt: r.updated_at,
+  };
+}
+
+app.get('/api/notes', (_req, res) => {
+  const rows = db.prepare('SELECT * FROM notes ORDER BY updated_at DESC').all() as unknown as NoteRow[];
+  res.json({
+    notes: rows.map((r) => ({ id: r.id, title: r.title, textPreview: r.text_preview, updatedAt: r.updated_at })),
+  });
+});
+
+app.get('/api/notes/:id', (req, res) => {
+  const row = db.prepare("SELECT * FROM notes WHERE id = ?").get(req.params.id) as unknown as NoteRow | undefined;
+  if (!row) {
+    res.status(404).json({ error: 'Note not found.' });
+    return;
+  }
+  res.json({ note: rowToNote(row) });
+});
+
+app.post('/api/notes', (req, res) => {
+  const body = req.body as { title?: string; blocks?: unknown[]; textPreview?: string };
+  const id = crypto.randomUUID();
+  const now = new Date().toISOString();
+  db.prepare('INSERT INTO notes (id, title, text_preview, doc_json, updated_at) VALUES (?, ?, ?, ?, ?)').run(
+    id,
+    (body.title ?? '').trim() || 'Untitled',
+    (body.textPreview ?? '').slice(0, 200),
+    JSON.stringify(body.blocks ?? []),
+    now
+  );
+  const row = db.prepare('SELECT * FROM notes WHERE id = ?').get(id) as unknown as NoteRow;
+  res.status(201).json({ note: rowToNote(row) });
+});
+
+app.put('/api/notes/:id', (req, res) => {
+  const row = db.prepare('SELECT id FROM notes WHERE id = ?').get(req.params.id) as { id: string } | undefined;
+  if (!row) {
+    res.status(404).json({ error: 'Note not found.' });
+    return;
+  }
+  const body = req.body as { title?: string; blocks?: unknown[]; textPreview?: string };
+  db.prepare('UPDATE notes SET title = ?, text_preview = ?, doc_json = ?, updated_at = ? WHERE id = ?').run(
+    (body.title ?? '').trim() || 'Untitled',
+    (body.textPreview ?? '').slice(0, 200),
+    JSON.stringify(body.blocks ?? []),
+    new Date().toISOString(),
+    req.params.id
+  );
+  const updated = db.prepare('SELECT * FROM notes WHERE id = ?').get(req.params.id) as unknown as NoteRow;
+  res.json({ note: rowToNote(updated) });
+});
+
+app.delete('/api/notes/:id', (req, res) => {
+  db.prepare('DELETE FROM notes WHERE id = ?').run(req.params.id);
+  res.status(204).end();
+});
+
+app.post('/api/notes/audio', (req, res) => {
+  const buf = req.body as Buffer;
+  if (!Buffer.isBuffer(buf) || buf.length === 0) {
+    res.status(400).json({ error: 'Empty audio upload.' });
+    return;
+  }
+  const name = `${crypto.randomUUID()}.audio`;
+  fs.writeFileSync(path.join(UPLOADS_DIR, name), buf);
+  res.status(201).json({ url: `/api/audio/${name}` });
+});
+
+app.get('/api/audio/:name', (req, res) => {
+  const name = path.basename(req.params.name);
+  const file = path.join(UPLOADS_DIR, name);
+  if (!fs.existsSync(file)) {
+    res.status(404).json({ error: 'Audio not found.' });
+    return;
+  }
+  res.setHeader('Cache-Control', 'public, max-age=31536000, immutable');
+  res.sendFile(file);
 });
 
 app.listen(PORT, () => {

@@ -251,6 +251,50 @@ export const STRINGS = {
   'game.riddles.desc': { en: 'Listen to simple Chinese descriptions and guess the word from your dictionary.', ru: 'Слушайте описание на простом китайском и угадывайте слово из вашего словаря.' },
   'game.min2': { en: '~2 min', ru: '~2 мин' },
   'game.min3': { en: '~3 min', ru: '~3 мин' },
+
+  // Notes
+  'header.notes': { en: 'Notes 筆記', ru: 'Заметки 筆記' },
+  'notes.title': { en: 'Notes 筆記', ru: 'Заметки 筆記' },
+  'notes.subtitle': {
+    en: 'Lesson notes, trip plans, anything. Share a link — anyone can view it, nothing is stored on a server.',
+    ru: 'Конспекты уроков, планы поездок — что угодно. Поделитесь ссылкой — любой увидит заметку, ничего не хранится на сервере.',
+  },
+  'notes.new': { en: '+ New note', ru: '+ Новая заметка' },
+  'notes.untitled': { en: 'Untitled', ru: 'Без названия' },
+  'notes.empty': { en: 'No notes yet — create your first one.', ru: 'Заметок пока нет — создайте первую.' },
+  'notes.back': { en: '← Notes', ru: '← К заметкам' },
+  'notes.loading': { en: 'Loading…', ru: 'Загружаю…' },
+  'notes.addAudio': { en: 'Add audio', ru: 'Добавить аудио' },
+  'notes.addTts': { en: 'Add TTS phrase', ru: 'Добавить фразу (озвучка)' },
+  'notes.ttsPlaceholder': { en: 'Type Chinese — click 🔊 to hear it', ru: 'Введите китайский текст — 🔊 озвучит' },
+  'notes.audioLoading': { en: 'Loading audio…', ru: 'Загружаю аудио…' },
+  'notes.share': { en: 'Share', ru: 'Поделиться' },
+  'notes.shareTitle': { en: 'Share this note', ru: 'Поделиться заметкой' },
+  'notes.shareBody': {
+    en: 'The note is packed into the link itself — no server, no account. Anyone with the link can view it (read-only).',
+    ru: 'Заметка зашита прямо в ссылку — без сервера и аккаунтов. Любой, у кого есть ссылка, увидит заметку (только чтение).',
+  },
+  'notes.copyLink': { en: 'Copy link', ru: 'Скопировать ссылку' },
+  'notes.copyTelegram': { en: 'Copy for Telegram', ru: 'Скопировать для Telegram' },
+  'notes.copied': { en: 'Copied!', ru: 'Скопировано!' },
+  'notes.telegramTip': {
+    en: 'Tip: in Telegram select any text → “Add link” to hide the long URL behind a word like “Plan”.',
+    ru: 'Совет: в Telegram выделите слово (например «План») → «Добавить ссылку» — длинный адрес спрячется за словом.',
+  },
+  'notes.tooLong': {
+    en: 'This link is long — it will NOT fit into one Telegram message. Split the note or share via email/docs.',
+    ru: 'Ссылка длинная — в одно сообщение Telegram НЕ влезет. Разбейте заметку на части или отправьте почтой/в документ.',
+  },
+  'notes.sizeOk': { en: 'Link length OK for Telegram', ru: 'Длина ссылки в порядке для Telegram' },
+  'notes.delete': { en: 'Delete', ru: 'Удалить' },
+  'notes.deleted': { en: 'Note deleted', ru: 'Заметка удалена' },
+  'notes.saving': { en: 'Saving…', ru: 'Сохраняю…' },
+  'notes.saved': { en: 'Saved', ru: 'Сохранено' },
+  'notes.saveToMine': { en: 'Save to my notes', ru: 'Сохранить себе' },
+  'notes.savedToMine': { en: 'Saved to your notes', ru: 'Сохранено в ваших заметках' },
+  'notes.openApp': { en: 'Open the app', ru: 'Открыть приложение' },
+  'notes.readOnly': { en: 'Read-only shared note', ru: 'Открытая по ссылке заметка (только чтение)' },
+  'notes.invalidShare': { en: 'This share link is invalid or corrupted.', ru: 'Ссылка повреждена или устарела.' },
 } as const;
 
 export type StringKey = keyof typeof STRINGS;
